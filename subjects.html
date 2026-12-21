@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Checklist – Choose Your Subjects</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 780px;
+      margin: 24px auto;
+      padding: 0 16px 40px;
+      background: #f5f5f5;
+      color: #111;
+    }
+    .back-link {
+      display: inline-block;
+      margin-bottom: 16px;
+      text-decoration: none;
+      color: #0969da;
+      font-weight: 600;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+    .hidden { display: none; }
+
+    /* Subject Selection Grid */
+    .subject-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .subject-btn {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 18px 16px;
+      text-align: left;
+      cursor: pointer;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #111;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .subject-btn:hover {
+      background: #eff6ff;
+      border-color: #0969da;
+    }
+
+    /* Subject Detail View */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      background: #e2e8f0;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .syllabus-link {
+      display: inline-block;
+      margin: 8px 0 18px;
+      padding: 10px 14px;
+      background: #0969da;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .syllabus-link:hover { background: #0757b8; }
+    .progress {
+      font-size: 0.9rem;
+      color: #475569;
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+    .topic-group {
+      margin-top: 16px;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #475569;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 4px;
+    }
+    .topic-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 9px 10px;
+      background: #f8fafc;
+      border-radius: 6px;
+      margin-top: 6px;
+      cursor: pointer;
+    }
+    .topic-item input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+    }
+    .topic-item span.done {
+      text-decoration: line-through;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <a class="back-link" href="index.html">← Back to Guide</a>
+
+  <!-- Subject Picker -->
+  <div id="picker-view" class="card">
+    <h1>Choose your subjects</h1>
+    <p>Select a subject to view the official SEAB syllabus and track your topic checklist.</p>
+    <div id="subject-grid" class="subject-grid"></div>
+  </div>
+
+  <!-- Subject Detail View -->
+  <div id="detail-view" class="card hidden">
+    <div class="top-bar">
+      <button class="btn" onclick="showPicker()">← Choose another subject</button>
+      <span id="progress-text" class="progress" style="margin:0;"></span>
+    </div>
+    <h1 id="subject-title" style="margin: 8px 0 4px;"></h1>
+    <p id="subject-subtitle" style="margin: 0; color: #475569;"></p>
+
+    <a id="syllabus-link" class="syllabus-link" href="#" target="_blank" rel="noopener noreferrer">
+      Open Official SEAB Syllabus ↗
+    </a>
+
+    <div id="topics-container"></div>
+  </div>
+
+  <script>
+    const SEAB_PAGE = "https://www.seab.gov.sg/home/examinations/gce-a-level/a-level-syllabuses-examined-for-private-candidates";
+    const STORAGE_KEY = "nsf-subject-checklist";
+
+    const subjects = {
+      bio: {
+        name: "H2 Biology",
+        subtitle: "SEAB A-Level H2 Biology (check syllabus code for your exam year on SEAB)",
+        url: SEAB_PAGE,
+        groups: [
+          {
+            title: "Core Ideas",
+            topics: [
+              "Cell Structure & Function",
+              "Biomolecules of Life",
+              "Enzymes",
+              "DNA & Genomics",
+              "Mitosis, Meiosis & Cell Cycle",
+              "Inheritance",
+              "Molecular Techniques & Bioinformatics",
+              "Cellular Respiration",
+              "Photosynthesis",
+              "Cell Signalling",
+              "Infectious Diseases",
+              "Organisation & Control of Prokaryotic & Eukaryotic Genomes",
+              "Evolution"
+            ]
+          },
+          {
+            title: "Extension Topics",
+            topics: [
+              "Stem Cells & Cancer",
+              "Climate Change & Biological Impact"
+            ]
+          }
+        ]
+      },
+      chem: {
+        name: "H2 Chemistry",
+        subtitle: "SEAB A-Level H2 Chemistry (check syllabus code for your exam year on SEAB)",
+        url: SEAB_PAGE,
+        groups: [
+          {
+            title: "Physical Chemistry",
+            topics: [
+              "Mole Concept & Stoichiometry",
+              "Atomic Structure",
+              "Chemical Bonding",
+              "The Gaseous State",
+              "Chemical Energetics (Thermochemistry & Thermodynamics)",
+              "Reaction Kinetics",
+              "Chemical Equilibria",
+              "Acid-Base Equilibria",
+              "Solubility Equilibria",
+              "Electrochemistry"
+            ]
+          },
+          {
+            title: "Inorganic Chemistry",
+            topics: [
+              "The Periodic Table: Chemical Periodicity",
+              "Group 2 Elements",
+              "Group 17 Elements",
+              "An Introduction to the Chemistry of Transition Elements"
+            ]
+          },
+          {
+            title: "Organic Chemistry",
+            topics: [
+              "Introduction to Organic Chemistry & Isomerism",
+              "Alkanes",
+              "Alkenes",
+              "Arenes",
+              "Halogen Derivatives",
+              "Hydroxy Compounds",
+              "Carbonyl Compounds",
+              "Carboxylic Acids & Derivatives",
+              "Nitrogen Compounds"
+            ]
+          }
+        ]
+      },
+      phys: {
+        name: "H2 Physics",
+        subtitle: "SEAB A-Level H2 Physics (check syllabus code for your exam year on SEAB)",
+        url: SEAB_PAGE,
+        groups: [
+          {
+            title: "Measurement & Mechanics",
+            topics: [
+              "Measurement & Uncertainties",
+              "Kinematics",
+              "Dynamics",
+              "Forces",
+              "Work, Energy & Power",
+              "Motion in a Circle",
+              "Gravitational Field"
+            ]
+          },
+          {
+            title: "Thermal, Oscillations & Waves",
+            topics: [
+              "Temperature & Ideal Gases",
+              "First Law of Thermodynamics",
+              "Oscillations",
+              "Wave Motion",
+              "Superposition"
+            ]
+          },
+          {
+            title: "Electricity & Magnetism",
+            topics: [
+              "Electric Fields",
+              "Current of Electricity",
+              "D.C. Circuits",
+              "Electromagnetism",
+              "Electromagnetic Induction",
+              "Alternating Current"
+            ]
+          },
+          {
+            title: "Modern Physics",
+            topics: [
+              "Quantum Physics",
+              "Nuclear Physics"
+            ]
+          }
+        ]
+      },
+      math: {
+        name: "H2 Mathematics",
+        subtitle: "SEAB A-Level H2 Mathematics (check syllabus code for your exam year on SEAB)",
+        url: SEAB_PAGE,
+        groups: [
+          {
+            title: "Pure Mathematics",
+            topics: [
+              "Functions & Graphs",
+              "Equations & Inequalities",
+              "Sequences & Series",
+              "Vectors",
+              "Complex Numbers",
+              "Differentiation & Applications",
+              "Maclaurin Series",
+              "Integration & Applications",
+              "Differential Equations"
+            ]
+          },
+          {
+            title: "Probability & Statistics",
+            topics: [
+              "Probability",
+              "Discrete Random Variables",
+              "Normal Distribution",
+              "Sampling",
+              "Hypothesis Testing",
+              "Correlation & Linear Regression"
+            ]
+          }
+        ]
+      }
+    };
+
+    function loadProgress() {
+      return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    }
+
+    function saveProgress(data) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+    }
+
+    function renderPicker() {
+      const grid = document.getElementById("subject-grid");
+      grid.innerHTML = "";
+      Object.entries(subjects).forEach(([key, subj]) => {
+        const btn = document.createElement("button");
+        btn.className = "subject-btn";
+        btn.innerHTML = `<span>${subj.name}</span><span>→</span>`;
+        btn.onclick = () => openSubject(key);
+        grid.appendChild(btn);
+      });
+    }
+
+    function showPicker() {
+      document.getElementById("detail-view").classList.add("hidden");
+      document.getElementById("picker-view").classList.remove("hidden");
+    }
+
+    function openSubject(key) {
+      const subj = subjects[key];
+      document.getElementById("picker-view").classList.add("hidden");
+      document.getElementById("detail-view").classList.remove("hidden");
+      document.getElementById("subject-title").textContent = subj.name;
+      document.getElementById("subject-subtitle").textContent = subj.subtitle;
+      document.getElementById("syllabus-link").href = subj.url;
+      renderTopics(key);
+    }
+
+    function renderTopics(key) {
+      const subj = subjects[key];
+      const container = document.getElementById("topics-container");
+      container.innerHTML = "";
+      const saved = loadProgress();
+      let total = 0;
+      let doneCount = 0;
+
+      subj.groups.forEach((group, gIdx) => {
+        const heading = document.createElement("div");
+        heading.className = "topic-group";
+        heading.textContent = group.title;
+        container.appendChild(heading);
+
+        group.topics.forEach((topic, tIdx) => {
+          total++;
+          const id = `${key}-${gIdx}-${tIdx}`;
+          const isDone = !!saved[id];
+          if (isDone) doneCount++;
+
+          const label = document.createElement("label");
+          label.className = "topic-item";
+          label.innerHTML = `
+            <input type="checkbox" ${isDone ? "checked" : ""} />
+            <span class="${isDone ? "done" : ""}">${topic}</span>
+          `;
+          label.querySelector("input").onchange = (e) => {
+            const data = loadProgress();
+            data[id] = e.target.checked;
+            saveProgress(data);
+            renderTopics(key);
+          };
+          container.appendChild(label);
+        });
+      });
+
+      document.getElementById("progress-text").textContent = `${doneCount} / ${total} completed`;
+    }
+
+    renderPicker();
+  </script>
+</body>
+</html>
