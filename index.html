@@ -26,7 +26,45 @@
     <label><input type="checkbox" /> Build weekly study schedule around camp routine</label>
   </div>
 <div class="card">
-<h2>3. Subject Roadmaps</h2>
+<h2>3. Subject Roadmaps</h2><section>
+  <h2>4. Practice Papers</h2>
+  <p>Open a subject, then choose a year.</p>
+  <div id="papers"></div>
+</section>
+
+<section>
+  <h2>5. New Section</h2>
+  <p>Add your content here.</p>
+</section>
+
+<style>
+  .folder { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 10px 14px; margin-top: 8px; }
+  .folder summary { cursor: pointer; font-weight: 600; }
+  .years { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .years a, .years span { border: 1px solid #ccc; border-radius: 6px; padding: 6px 12px; text-decoration: none; }
+  .years span { color: #777; }
+</style>
+
+<script>
+  const subjects = {
+    "h2-math": "H2 Mathematics",
+    "h2-chemistry": "H2 Chemistry",
+    "h2-biology": "H2 Biology",
+    "h2-physics": "H2 Physics"
+  };
+  const LATEST_AVAILABLE = 2025; // change to 2026 once you have those papers
+
+  const papers = document.getElementById("papers");
+  for (const [folder, name] of Object.entries(subjects)) {
+    let years = "";
+    for (let y = 2018; y <= 2026; y++) {
+      years += y <= LATEST_AVAILABLE
+        ? `<a href="papers/${folder}/${y}.pdf" target="_blank">${y}</a>`
+        : `<span>${y} (coming soon)</span>`;
+    }
+    papers.innerHTML += `<details class="folder"><summary>📁 ${name}</summary><div class="years">${years}</div></details>`;
+  }
+</script>
 <p>Outline core topics, weekly revision targets, and self-checks for each retake subject.</p>
 </div>
 </body>
