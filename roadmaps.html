@@ -115,15 +115,15 @@
         desc: "Topic summary PDFs for H2 Mathematics.",
         pdfs: [
           {title: "Functions", file: "pdfs/01_Functions.pdf" },
-          {title: "Graphs and transformations", file: "pdfs/02_Graphs_and_Transformations.pdf"},
-          {title: "Equations and Inequalities",file: "pdfs/03_Equations_and_Inequalities.pdf"},
-          {title: "Sequences and Series", file: "pdfs/04_Sequences_and_Series.pdf"},
-          {title: "Basic Properties of Vectors", file: "pdfs/05_Basic_Properties_of_Vectors.pdf"},
-          {title: "Scalar and Vector Products", file: "pdfs/06_Scalar_and_Vector_Products.pdf"},
-          {title: "Three Dimensional Vector Geometry", file: "pdfs/07_Three_Dimensional_Vector_Geometry.pdf"},
-          {title: "Complex Numbers Cartesian Form", file: "pdfs/08_Complex_Numbers_Cartesian_Form.pdf"},
-          {title: "Differentiation and applications", file: "pdfs/09_Differentiation_and_Applications.pdf"},
-          {title: "Maclaurin Series", file: "pdfs/10_Maclaurin_Series.pdf"}
+          {title: "Graphs and Transformations", file: "pdfs/02_Graphs_and_Transformations.pdf" },
+          {title: "Equations and Inequalities",file: "pdfs/03_Equations_and_Inequalities.pdf" },
+          {title: "Sequences and Series", file: "pdfs/04_Sequences_and_Series.pdf" },
+          {title: "Basic Properties of Vectors", file: "pdfs/05_Basic_Properties_of_Vectors.pdf" },
+          {title: "Scalar and Vector Products", file: "pdfs/06_Scalar_and_Vector_Products.pdf" },
+          {title: "Three Dimensional Vector Geometry", file: "pdfs/07_Three_Dimensional_Vector_Geometry.pdf" },
+          {title: "Complex Numbers Cartesian Form", file: "pdfs/08_Complex_Numbers_Cartesian_Form.pdf" },
+          {title: "Differentiation and applications", file: "pdfs/09_Differentiation_and_Applications.pdf" },
+          {title: "Maclaurin Series", file: "pdfs/10_Maclaurin_Series.pdf" }
         ]
       },
       "h2-chemistry": {
@@ -167,28 +167,28 @@
 
     function openSubject(key) {
       const subj = roadmaps[key];
-      document.getElementById("subjects-view").classList.add("hidden");
+      const container = document.getElementById("pdf-container");
       document.getElementById("detail-view").classList.remove("hidden");
       document.getElementById("subject-title").textContent = subj.name;
       document.getElementById("subject-desc").textContent = subj.desc;
 
-      const container = document.getElementById("pdf-container");
       if (!subj.pdfs.length) {
         container.innerHTML = `<p class="empty-note">No PDFs added for ${subj.name} yet. Add a PDF file to your repo and list it in <code>roadmaps.html</code>.</p>`;
         return;
       }
+
 const items = subj.pdfs
   .map(
-    (pdf) => `<li style="display:flex;align-items:center;gap:8px;margin-bottom:8px;">
+    (pdf) => `
+    <li style="display:flex;align-items:center;gap:8px;margin-bottom:8px;">
       <input type="checkbox" style="width:16px;height:16px;cursor:pointer;" />
       <a href="${pdf.file}" target="_blank" rel="noopener noreferrer">${pdf.title} (PDF) ↗</a>
-    </li>`
+    </li>
+    `
   )
   .join("");
-container.innerHTML = `<ul class="pdf-list" style="list-style:none;padding-left:0;">${items}</ul>`;
-      
-
-    }
+container.innerHTML = `<ul class="pdf-list" style="list-style:none;padding-left:0;">${items}</ul>`; 
+}
 
     renderSubjects();
   </script>
