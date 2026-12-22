@@ -173,9 +173,9 @@
       }
 
       const items = subj.pdfs
-        .map((pdf) => `<li><a href="${pdf.file}" target="_blank" rel="noopener noreferrer">${pdf.title} (PDF) ↗</a></li>`)
+        .map((pdf) => `<li style="display:flex;align-items:centre;gap:8px;margin-botom:8px"><input type="checkbox" style="width:16px;height:16px;cursor:pointer;" /><a href="${pdf.file}" target="_blank" rel="noopener noreferrer">${pdf.title} (PDF) ↗</a></li>`)
         .join("");
-      container.innerHTML = `<ul class="pdf-list">${items}</ul>`;
+      container.innerHTML = `<ul class="pdf-list" style="list-style:none;padding-left:0;">${items}</ul>`;
     }
 
     renderSubjects();
