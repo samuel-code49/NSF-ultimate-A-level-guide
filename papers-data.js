@@ -136,9 +136,9 @@ const subjects = {
         },
         "Anglo-Chinese Junior College": {
             "Paper 1": "https://document.grail.moe/84abe16d9c4545d6bc5c81d8640d3285.pdf",
-            "Paper 2": "https://documentgrailmoe/84abe16d9c4545d6bc5c81d8640d3285pdf",
-            "Paper 1 Answer Key": "https://documentgrailmoe/84abe16d9c4545d6bc5c81d8640d3285pdf",
-            "Paper 2 Answer Key": "https://documentgrailmoe/84abe16d9c4545d6bc5c81d8640d3285pdf"
+            "Paper 2": "https://document.grail.moe/84abe16d9c4545d6bc5c81d8640d3285.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/84abe16d9c4545d6bc5c81d8640d3285.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/84abe16d9c4545d6bc5c81d8640d3285.pdf"
         },
         "Eunioa Junior College": {
             "Paper 1": "https://document.grail.moe/f33ff0494ec24f509becfd04e4b2abe8.pdf",
