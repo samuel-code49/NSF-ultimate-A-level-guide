@@ -77,6 +77,37 @@ const subjects = {
             "Paper 1 Answer Key": "https://document.grail.moe/8394b70ad5834a0f95e0cea7939c9499.pdf",
             "Paper 2 Answer Key": "https://document.grail.moe/ceed12f380d74246ac17cdec30d145fb.pdf"
         },
+        "National Junior College": { 
+            "Paper 1": "https://document.grail.moe/6e17e1557fcb4cdc900daa00a0b9b3b2.pdf",
+            "Paper 2": "https://document.grail.moe/cab946f91dec4d04864a65e2e920d068.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/3a147a8b5f9d4ae58eaec1cb52e017d1.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/709e0a0540c64f0cbd0fc2c86cf95cf7.pdf"
+        },
+        "Nanyang Junior College": {
+            "Paper 1": "https://document.grail.moe/c4ee921ba53048e5ab14ce8a651f034a.pdf",
+            "Paper 2": "https://document.grail.moe/e22a34c6722b493ca8df04e22703e303.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/bbe61988fa14410794648204d3d7fe87.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/677fd25d9e6b4a5d9d308190398a271a.pdf"
+        },
+        "River Valley High School": {
+            "Paper 1": "https://document.grail.moe/72a795794b334abab418cd582185a99f.pdf",
+            "Paper 2": "https://document.grail.moe/6f4a2a9fed6f4dcfaa2949e3f38f96be.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/aa82498583ca40f99a4387517d8d1326.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/0bf5fb87b6ae450f956d5bce31ffd5eb.pdf"
+        },
+        "Temasek Junior College": {
+            "Paper 1": "https://document.grail.moe/0c48d1e2b9c54879a3c9d7d5cbf6a214.pdf",
+            "Paper 2": "https://document.grail.moe/6874424f43524c81873dbbbe8314d45e.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/6d2cbba8b27e4159a1b62625efaf4708.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/52e490b205b145ba96ec3b76c6128315.pdf"
+        },
+        "Vicotria Junior College": {
+            "Paper 1": "https://document.grail.moe/e73ffe5d1def4a44946d3ce1d197b0f2.pdf",
+            "Paper 2": "https://document.grail.moe/67d1e69483be4cfb92db51dfae04bb7f.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/8462ed2fc82b44bba09d22962d3bb3ba.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/265344a00e6f4ce58c843272ce92623b.pdf"
+        }
+
 }
     },
 },
