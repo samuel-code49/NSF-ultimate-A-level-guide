@@ -57,9 +57,30 @@ const subjects = {
             "Paper 1 Answer Key": "https://document.grail.moe/fd764b4a4da24915adaa7d8f161ddb21.pdf",
             "Paper 2 Answer Key": "https://document.grail.moe/0dfadd50bb5545a78e37a675989118e4.pdf"
         }
-    }
-  },
+    },
+    2025: {
+        "Hwa Chong Institution": {
+            "Paper 1": "https://document.grail.moe/d88c105402eb4e79a02729999ef3a53f.pdf",
+            "Paper 2": "https://document.grail.moe/bb32c1b2ad664696b5ecf7b7301f8504.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/bc9fa35ae7fa4365b6e796ebd2fad8c2.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/88e034125d7745e2bfe597791ac0f2bc.pdf"
+        },
+        "Dunman High school": {
+            "Paper 1": "https://document.grail.moe/3130f9dc943f4173a2a98dd52bbb9be1.pdf",
+            "Paper 2": "https://document.grail.moe/26d480a34d374798a12c4839086f2aa8.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/8d0850063532457797122d266689bc9a.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/3ba57aa630d7458aaf0ac1969299d3ba.pdf"
+        },
+        "Eunioa Junior College": {
+            "Paper 1": "https://document.grail.moe/f33ff0494ec24f509becfd04e4b2abe8.pdf",
+            "Paper 2": "https://document.grail.moe/785139a4acfc4ea5b3169509a7248115.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/8394b70ad5834a0f95e0cea7939c9499.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/ceed12f380d74246ac17cdec30d145fb.pdf"
+        },
+}
+    },
 },
+
   "h2-chemistry": { name: "H2 Chemistry", years: {} },
   "h2-biology": { name: "H2 Biology", years: {} },
   "h2-physics": { name: "H2 Physics", years: {} },
