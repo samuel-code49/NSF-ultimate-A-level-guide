@@ -74,11 +74,17 @@
           })
           .join("");
 
-        contentEl.innerHTML = `
-          <a class="back" href="index.html">← Back to Guide</a>
-          <h2>${subj.name} — ${year}</h2>
-          <div>${schoolBtns || "<p>No schools added yet.</p>"}</div>
-        `;
+        const combinedPdfNote =
+  year === "2024"
+    ? `<p style="font-size: 0.85rem; color: #666; margin-top: 12px;">* For National Junior College and Anglo-Chinese Junior College, Paper 1, Paper 2, and answer keys are combined in a single PDF.</p>`
+    : "";
+
+contentEl.innerHTML = `
+  <a class="back" href="index.html">← Back to Guide</a>
+  <h2>${subj.name} - ${year}</h2>
+  <div>${schoolBtns || "<p>No schools added yet.</p>"}</div>
+  ${combinedPdfNote}
+`;
         return;
       }
 
