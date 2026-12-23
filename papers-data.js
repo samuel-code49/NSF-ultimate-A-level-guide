@@ -14,10 +14,52 @@ const subjects = {
           "Paper 2": "https://document.grail.moe/cc0674162d0440be9431c4f141d6f659.pdf",
           "Paper 1 Answer Key": "https://document.grail.moe/2968450885134db0ae01fbb4a1bb1b40.pdf",
           "Paper 2 Answer Key": "https://document.grail.moe/d9f136dc7e704179b010dd11f08a0b35.pdf"
+        },
+        "Anglo_Chinese Junior College": {
+            "Paper 1": "https://document.grail.moe/8e880c6c5b234593b445eba8baadb2a1.pdf",
+            "Paper 2": "https://document.grail.moe/4005853423f44339bcd4ae8b7ee57b91.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/f54dbd022163499686abcd2f2486399a.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/c6605913b6eb4e77916b6f4b5fa59f14.pdf"
+        },
+        "Eunioa Junior College": {
+            "Paper 1": "https://document.grail.moe/8f609262960b4982a6d30c1f4111d4fb.pdf",
+            "Paper 2": "https://document.grail.moe/c159da2decc2479e8519c92a0638bbfb.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/2dbe6ce3d109454289758b043bab447a.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/a29c366e64424a4e983a151dc0dc9113.pdf"
+        },
+        "River Valley High School": {
+            "Paper 1": "https://document.grail.moe/6c99a24514764e19931f69103a1675e5.pdf",
+            "Paper 2": "https://document.grail.moe/6c99a24514764e19931f69103a1675e5pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/3dfb7f5a351e42fd901a58273dbcf486.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/e5597ef4d5914bab947400ebb0bf1778.pdf"
+        },
+        "Nanyang Junior College": {
+            "Paper 1": "https://document.grail.moe/78483a7ba23c4a05b905064e44b4d4f1.pdf",
+            "Paper 2": "https://document.grail.moe/8ffe33e9a0644a588343840b1aa5b52e.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/93827dd97cd344a0b6b74fc19898a31f.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/4b64b1d0467642c3817d6db6fe100799.pdf"
+        },
+        "National Junior College": {
+            "Paper 1": "https://document.grail.moe/a50b081bf107429b90870db859bf123a.pdf",
+            "Paper 2": "https://document.grail.moe/f44af25ef5d34635ba5fe626669a0544.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/b1484ff66ff242eabccc3b4ce3e52990.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/5d902c17bca34cac8a7d837b8df9c46f.pdf"
+        },
+        "Victoria Junior College": {
+            "Paper 1": "https://document.grail.moe/52265ce000844bc5ae131875101bd560.pdf",
+            "Paper 2": "https://document.grail.moe/277e41d162ab4319a8afdf03cf396c34.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/a96c78ebee2b4f4ea2304ad83b92fbaf.pdf",
+            "Paper 2 answer Key": "https://document.grail.moe/faf10207e9734207832a6a4fe1f7a202.pdf"
+        },
+        "Temasek Junior College": {
+            "Paper 1": "https://document.grail.moe/7542fd0e72c24b2ca14560bd54a72ef5.pdf",
+            "Paper 2": "https://document.grail.moe/1a03c60caaaa40d7933c36a3473f36d2.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/fd764b4a4da24915adaa7d8f161ddb21.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/0dfadd50bb5545a78e37a675989118e4.pdf"
         }
-      }
     }
   },
+},
   "h2-chemistry": { name: "H2 Chemistry", years: {} },
   "h2-biology": { name: "H2 Biology", years: {} },
   "h2-physics": { name: "H2 Physics", years: {} },
