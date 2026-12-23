@@ -15,7 +15,7 @@ const subjects = {
           "Paper 1 Answer Key": "https://document.grail.moe/2968450885134db0ae01fbb4a1bb1b40.pdf",
           "Paper 2 Answer Key": "https://document.grail.moe/d9f136dc7e704179b010dd11f08a0b35.pdf"
         },
-        "Anglo_Chinese Junior College": {
+        "Anglo Chinese Junior College": {
             "Paper 1": "https://document.grail.moe/8e880c6c5b234593b445eba8baadb2a1.pdf",
             "Paper 2": "https://document.grail.moe/4005853423f44339bcd4ae8b7ee57b91.pdf",
             "Paper 1 Answer Key": "https://document.grail.moe/f54dbd022163499686abcd2f2486399a.pdf",
@@ -65,7 +65,7 @@ const subjects = {
             "Paper 1 Answer Key": "https://document.grail.moe/bc9fa35ae7fa4365b6e796ebd2fad8c2.pdf",
             "Paper 2 Answer Key": "https://document.grail.moe/88e034125d7745e2bfe597791ac0f2bc.pdf"
         },
-        "Dunman High school": {
+        "Dunman High School": {
             "Paper 1": "https://document.grail.moe/3130f9dc943f4173a2a98dd52bbb9be1.pdf",
             "Paper 2": "https://document.grail.moe/26d480a34d374798a12c4839086f2aa8.pdf",
             "Paper 1 Answer Key": "https://document.grail.moe/8d0850063532457797122d266689bc9a.pdf",
