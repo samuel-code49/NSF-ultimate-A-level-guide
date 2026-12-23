@@ -65,12 +65,12 @@
     "h2-physics": "H2 Physics",
     "h1-gp": "H1 General Paper"
   };
-  const LATEST_AVAILABLE = 2025; // change to 2026 once you have those papers
-
+  const LATEST_AVAILABLE = 2026; // change to 2026 once you have those papers
+  
   const papers = document.getElementById("papers");
   for (const [folder, name] of Object.entries(subjects)) {
     let years = "";
-    for (let y = 2018; y <= 2026; y++) {
+    for (let y = 2020; y <= 2026; y++) {
       years += y <= LATEST_AVAILABLE
         ? `<a href="papers/${folder}/${y}.pdf" target="_blank">${y}</a>`
         : `<span>${y} (coming soon)</span>`;
