@@ -141,10 +141,10 @@ const subjects = {
             "Paper 2 Answer Key": "https://document.grail.moe/84abe16d9c4545d6bc5c81d8640d3285.pdf"
         },
         "Eunioa Junior College": {
-            "Paper 1": "https://document.grail.moe/f33ff0494ec24f509becfd04e4b2abe8.pdf",
-            "Paper 2": "https://document.grail.moe/785139a4acfc4ea5b3169509a7248115.pdf",
-            "Paper 1 Answer Key": "https://document.grail.moe/8394b70ad5834a0f95e0cea7939c9499.pdf",
-            "Paper 2 Answer Key": "https://document.grail.moe/ceed12f380d74246ac17cdec30d145fb.pdf"
+            "Paper 1": "https://document.grail.moe/ac1de35fac6c498f8a60374c78c3c6b4.pdf",
+            "Paper 2": "https://document.grail.moe/ac1de35fac6c498f8a60374c78c3c6b4.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/ac1de35fac6c498f8a60374c78c3c6b4.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/ac1de35fac6c498f8a60374c78c3c6b4.pdf"
         }
 
     }
