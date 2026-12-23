@@ -108,7 +108,46 @@ const subjects = {
             "Paper 2 Answer Key": "https://document.grail.moe/265344a00e6f4ce58c843272ce92623b.pdf"
         }
 
-}
+    },
+    2024: {
+        "Victoria Junior College": {
+            "Paper 1": "https://document.grail.moe/336c0200519141b6ab8ff24aa8bfc6fd.pdf?download=VJC%202024%20H2%20JC2%20Math%20Prelim%20P1%20Questions_Student.pdf",
+            "Paper 2": "https://document.grail.moe/8f2969d3e7dd4ceba9dbff95229842bd.pdf?download=VJC%202024%20H2%20JC2%20Math%20Prelim%20P2%20Questions_Student.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/1030fca44ec2465e808eb94740e92a99.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/fc28dc61abe840f380ff9709317e04b5.pdf"
+        },
+        "National Junior College": {
+            "Paper 1": "https://document.grail.moe/69b2a178a494410581d488d2498b5f9d.pdf",
+            "Paper 2": "https://document.grail.moe/69b2a178a494410581d488d2498b5f9d.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/69b2a178a494410581d488d2498b5f9d.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/69b2a178a494410581d488d2498b5f9d.pdf"
+        },
+        "Nanyang Junior College": {
+            "Paper 1": "https://document.grail.moe/c30dba8d50294b2890bbf5a6a1a00717.pdf",
+            "Paper 2": "https://document.grail.moe/637df269da264e1daf6709c60271ca87.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/0e4c14adea774a34bd995cf68ff4d78e.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/5e445a77ccdf466b83078bbf18947877.pdf"
+        },
+        "Hwa Chong Institution": {
+            "Paper 1": "https://document.grail.moe/50c893343e2248f2af416f2a145821d1.pdf",
+            "Paper 2": "https://document.grail.moe/19c35b90dff94c2dbfe8eb3f0170a711.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/45c24520eb1148fea74c9ce120deb3d3.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/3b7b3e9323ad49239d89dee251e335ee.pdf"
+        },
+        "Anglo-Chinese Junior College": {
+            "Paper 1": "https://document.grail.moe/84abe16d9c4545d6bc5c81d8640d3285.pdf",
+            "Paper 2": "https://documentgrailmoe/84abe16d9c4545d6bc5c81d8640d3285pdf",
+            "Paper 1 Answer Key": "https://documentgrailmoe/84abe16d9c4545d6bc5c81d8640d3285pdf",
+            "Paper 2 Answer Key": "https://documentgrailmoe/84abe16d9c4545d6bc5c81d8640d3285pdf"
+        },
+        "Eunioa Junior College": {
+            "Paper 1": "https://document.grail.moe/f33ff0494ec24f509becfd04e4b2abe8.pdf",
+            "Paper 2": "https://document.grail.moe/785139a4acfc4ea5b3169509a7248115.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/8394b70ad5834a0f95e0cea7939c9499.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/ceed12f380d74246ac17cdec30d145fb.pdf"
+        }
+
+    }
     },
 },
 
