@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Practice Papers</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: #f5f5f7;
+      color: #1d1d1f;
+    }
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    a, button {
+      display: inline-block;
+      margin: 6px 0;
+      padding: 10px 14px;
+      border-radius: 8px;
+      border: 1px solid #d2d2d7;
+      background: #f5f5f7;
+      color: #1d1d1f;
+      text-decoration: none;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    a:hover, button:hover {
+      background: #e8e8ed;
+    }
+    .back {
+      margin-bottom: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div id="content"></div>
+  </div>
+
+  <script src="papers-data.js"></script>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const subjectKey = params.get("subject");
+    const year = params.get("year");
+    const contentEl = document.getElementById("content");
+
+    const subj = subjects[subjectKey];
+    const yearSchools = subj && subj.years && subj.years[year] ? subj.years[year] : {};
+
+    let selectedSchool = null;
+
+    function render() {
+      if (!subj || !year) {
+        contentEl.innerHTML = `
+          <a class="back" href="index.html">← Back to Guide</a>
+          <h2>Paper not found</h2>
+        `;
+        return;
+      }
+
+      if (!selectedSchool) {
+        const schoolNames = Object.keys(yearSchools);
+        const schoolBtns = schoolNames
+          .map((school) => {
+            const safeSchool = school.replace(/'/g, "\\'");
+            return `<div><button type="button" onclick="openSchool('${safeSchool}')">${school}</button></div>`;
+          })
+          .join("");
+
+        contentEl.innerHTML = `
+          <a class="back" href="index.html">← Back to Guide</a>
+          <h2>${subj.name} — ${year}</h2>
+          <div>${schoolBtns || "<p>No schools added yet.</p>"}</div>
+        `;
+        return;
+      }
+
+      const paperItems = yearSchools[selectedSchool] || {};
+      const linksHTML = Object.entries(paperItems)
+        .map(([label, url]) => {
+          if (!url) {
+            return `<div>${label} (link not added yet)</div>`;
+          }
+          return `<div><a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a></div>`;
+        })
+        .join("");
+
+      contentEl.innerHTML = `
+        <button class="back" type="button" onclick="backToSchools()">← Back to ${year} Schools</button>
+        <h2>${subj.name} — ${year} — ${selectedSchool}</h2>
+        <div>${linksHTML}</div>
+      `;
+    }
+
+    function openSchool(school) {
+      selectedSchool = school;
+      render();
+    }
+
+    function backToSchools() {
+      selectedSchool = null;
+      render();
+    }
+
+    render();
+  </script>
+</body>
+</html>
