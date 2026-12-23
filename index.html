@@ -59,26 +59,144 @@
 
 <script>
   const subjects = {
-    "h2-math": "H2 Mathematics",
-    "h2-chemistry": "H2 Chemistry",
-    "h2-biology": "H2 Biology",
-    "h2-physics": "H2 Physics",
-    "h1-gp": "H1 General Paper"
-  };
-  const LATEST_AVAILABLE = 2026; // change to 2026 once you have those papers
-  
-  const papers = document.getElementById("papers");
-  for (const [folder, name] of Object.entries(subjects)) {
-    let years = "";
-    for (let y = 2020; y <= 2026; y++) {
-      years += y <= LATEST_AVAILABLE
-        ? `<a href="papers/${folder}/${y}.pdf" target="_blank">${y}</a>`
-        : `<span>${y} (coming soon)</span>`;
+    "h2-math": {
+      name: "H2 Mathematics",
+      years: {
+        2026: {
+          "Raffles Institution": {
+            "Paper 1": "https://document.grail.moe/7df3838a80a44a07a96d2b73326e3bec.pdf",
+            "Paper 2": "https://document.grail.moe/cc0674162d0440be9431c4f141d6f659.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/2968450885134db0ae01fbb4a1bb1b40.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/d9f136dc7e704179b010dd11f08a0b35.pdf"
+          },
+          "Hwa Chong Institution": {
+            "Paper 1": "https://document.grail.moe/7df3838a80a44a07a96d2b73326e3bec.pdf",
+            "Paper 2": "https://document.grail.moe/cc0674162d0440be9431c4f141d6f659.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/2968450885134db0ae01fbb4a1bb1b40.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/d9f136dc7e704179b010dd11f08a0b35.pdf"
+          }
+        }
+      }
+    },
+    "h2-chemistry": {
+      name: "H2 Chemistry",
+      years: {}
+    },
+    "h2-biology": {
+      name: "H2 Biology",
+      years: {}
+    },
+    "h2-physics": {
+      name: "H2 Physics",
+      years: {}
+    },
+    "h1-gp": {
+      name: "H1 General Paper",
+      years: {}
     }
-    papers.innerHTML += `<details class="folder"><summary>📁 ${name}</summary><div class="years">${years}</div></details>`;
-  }
-</script>
+  };
 
+  const LATEST_AVAILABLE = 2026;
+  const papersEl = document.getElementById("papers");
+  const YEARS = [2020, 2021, 2022, 2023, 2024, 2025, 2026];
+
+  let selectedSubject = null;
+  let selectedYear = null;
+  let selectedSchool = null;
+
+  function renderPapers() {
+    if (!papersEl) return;
+
+    if (!selectedSubject) {
+      papersEl.innerHTML = Object.entries(subjects)
+        .map(([key, subj]) => {
+          const yearBtns = YEARS.map((y) => {
+            const hasYear = subj.years && subj.years[y] && Object.keys(subj.years[y]).length > 0;
+            return hasYear
+              ? `<button type="button" onclick="openYear('${key}', ${y})">${y}</button>`
+              : `<span>${y} (coming soon)</span>`;
+          }).join("");
+
+          return `
+            <details class="folder" open>
+              <summary>${subj.name}</summary>
+              <div class="years">${yearBtns}</div>
+            </details>
+          `;
+        })
+        .join("");
+      return;
+    }
+
+    const subj = subjects[selectedSubject];
+    const yearSchools = (subj.years && subj.years[selectedYear]) || {};
+
+    if (!selectedSchool) {
+      const schoolNames = Object.keys(yearSchools);
+      const schoolBtns = schoolNames
+        .map((school) => {
+          const safeSchool = school.replace(/'/g, "\\'");
+          return `<div style="margin-bottom:8px;"><button type="button" onclick="openSchool('${safeSchool}')">${school}</button></div>`;
+        })
+        .join("");
+
+      papersEl.innerHTML = `
+        <div>
+          <button type="button" onclick="backToSubjects()">← Back</button>
+          <h3>${subj.name} — ${selectedYear}</h3>
+          <div>${schoolBtns || "<p>No schools added yet.</p>"}</div>
+        </div>
+      `;
+      return;
+    }
+
+    // View 3: Paper 1, Paper 2, Answer Keys for the clicked School
+    const papersItems = yearSchools[selectedSchool] || {};
+    const linksHTML = Object.entries(papersItems)
+      .map(([label, url]) => {
+        const isPlaceholder = !url || url === "";
+        if (isPlaceholder) {
+          return `<div style="margin-bottom:8px;">${label} (link not added yet)</div>`;
+        }
+        return `<div style="margin-bottom:8px;"><a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a></div>`;
+      })
+      .join("");
+
+    papersEl.innerHTML = `
+      <div>
+        <button type="button" onclick="backToSchools()">← Back</button>
+        <h3>${subj.name} — ${selectedYear} — ${selectedSchool}</h3>
+        <div>${linksHTML}</div>
+      </div>
+    `;
+  }
+
+  function openYear(subjectKey, year) {
+    selectedSubject = subjectKey;
+    selectedYear = year;
+    selectedSchool = null;
+    renderPapers();
+  }
+
+  function openSchool(school) {
+    selectedSchool = school;
+    renderPapers();
+  }
+
+  function backToSubjects() {
+    selectedSubject = null;
+    selectedYear = null;
+    selectedSchool = null;
+    renderPapers();
+  }
+
+  function backToSchools() {
+    selectedSchool = null;
+    renderPapers();
+  }
+
+  renderPapers();
+</script>
 </div>
 </body>
 </html>
