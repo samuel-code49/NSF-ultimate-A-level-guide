@@ -213,14 +213,83 @@ const subjects = {
     years: {
     2026: {
         "Hwa Chong Institution": {
-            "Paper 1": "https://document.grail.moe/6743f24dc1eb47789f26f651523ea0c3.pdf"
+            "Paper 1": "https://document.grail.moe/6743f24dc1eb47789f26f651523ea0c3.pdf",
+            "Paper 2": "https://document.grail.moe/f12f4a09cd8f4a188035d5463689f150.pdf",
+            "Paper 3": "https://document.grail.moe/ea507c91aadc4572a5f02ea423bb6ae5.pdf",
+            "Paper 4": "https://document.grail.moe/a08968b319e745cca8826c48ab183f42.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/52c7d9bc3bd442799592df14ed79a099.pdf",
+            "Paper 2 Ansnwer Key": "https://document.grail.moe/11e9d3547e7d4c2181d1f6119f66e7ce.pdf",
+            "Paper 3 Answer Key": "https://document.grail.moe/5792b821003946e5bc1e7c6bfd953f33.pdf",
+            "Paper 4 Answer Key": "https://document.grail.moe/2157d45d20874bc78209bf5e6c2b3db4.pdf"
+        },
+        "Anglo-Chinese Junior College": {
+            "Paper 1": "https://document.grail.moe/a2c52b5b1ff44a7b97a9cdee762e09bd.pdf",
+            "Paper 2": "https://document.grail.moe/db8bb9f8fcd7494080752bc7926265f6.pdf",
+            "Paper 3": "https://document.grail.moe/41e27dc0e4ab49f4b324379c45ca2bfa.pdf",
+            "Paper 4": "https://document.grail.moe/5748af1958f0473daf0c160b1f2577ea.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/9f0e6913e9164c9ab5d9553b19e168cd.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/d2ddb77f68f4463998a87845afd29125.pdf",
+            "Paper 3 Answer Key": 'https://document.grail.moe/f5835382993548e084c3e14825673633.pdf',
+            "Paper 4 Answer Key": "https://document.grail.moe/06ca84a6d4b24006990fd4d756c20cd9.pdf"
+        },
+        "Eunoia Junior College": {
+            "Paper 1": "https://document.grail.moe/40be61e0b2174025a92df8d7552a90d5.pdf",
+            "Paper 2": "https://document.grail.moe/980b5b40d75b4a54a478836f92c4fb82.pdf",
+            "Paper 3": "https://document.grail.moe/51111095ad19410086c1249762723d4d.pdf",
+            "Paper 4": "https://document.grail.moe/698fb7da54e34ce8985e4160d39195ff.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/4fb1d5597d344adaaba54b5dbddee602.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/69238eb726f2425c967df42237eee2b8.pdf",
+            "Paper 3 Answer Key": "https://document.grail.moe/2053e4325b5b49279b8970d459793433.pdf",
+            "Paper 4 Answer Key": "https://document.grail.moe/a302bb8909ca4f8faa6636da9c804815.pdf"
+        },
+        "Nanyang Junior College": {
+          "Paper 1": "https://document.grail.moe/08e955fd1d554dc58d5789262aaa6bc1.pdf",
+          "Paper 2": "https://document.grail.moe/55a9390597014a6fb9257896e0203a81.pdf",
+          "Paper 3": "https://document.grail.moe/c176386b983a4d6aac5f2894d3f6b37c.pdf",
+          "Paper 4": "",
+          "Paper 1 Answer Key": "https://document.grail.moe/f99d531bb35741ef9a60f4efb9905231.pdf",
+          "Paper 2 Answer Key": "https://document.grail.moe/acadc9da902a43dd8567c5fbaf4616a2.pdf",
+          "Paper 3 Answer Key": "https://document.grail.moe/53d35af737074c0a920423a800c77a8a.pdf",
+          "Paper 4 Answer Key": ""
+        },
+        "Anderson-Serangoon Junior College": {
+            "Paper 1": "https://document.grail.moe/165b4a0e0df04f568b45fe66f11c8168.pdf",
+            "Paper 2": "https://document.grail.moe/f651927721a84c168a0a35a3b62c465d.pdf",
+            "Paper 3": "https://document.grail.moe/bd0345151cca4e259b15433dece9afa5.pdf",
+            "Paper 4": "https://document.grail.moe/892eaffeee7e48d696c029ff6dfd8eff.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/2360e1f6f4404dbaae7a0016a7aac419.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/c39a03e04c864cbf8896035209e029d9.pdf",
+            "Paper 3 Answer Key": "https://document.grail.moe/2db6f8c212e84203a86e3c7de71adce5.pdf",
+            "Paper 4 Answer Key": "https://document.grail.moe/a0ea01a7c8a8458cb087d0fc301aa812.pdf"
+        },
+        "National Junior College": {
+            "Paper 1": "https://document.grail.moe/b8483e565071478f8e7e59de594efb00.pdf",
+            "Paper 2": "https://document.grail.moe/174539699f354b6e9db63eecde2e0d3c.pdf",
+            "Paper 3": "https://document.grail.moe/8abf323f1edc4d258a6cdea349b9be99.pdf",
+            "Paper 4": "https://document.grail.moe/8fdc89a483574edab78404a70bed4bbd.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/612fa8e519994b11ba114abbc7094ded.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/17b210be15a44984b8adbda5097e0406.pdf",
+            "Paper 3 Answer Key": "https://document.grail.moe/050b92a1b5534422a82f2f8aa7ddbb0c.pdf",
+            "Paper 4 Answer Key": "https://document.grail.moe/b3081c8507ff4402876f9d5bdac019a7.pdf"
+        },
+        "Temasek Junior College": {
+            "Paper 1": "https://document.grail.moe/b0bb2efe277d4dd4b71ff787c468f6bc.pdf",
+            "Paper 2": "https://document.grail.moe/88cd8dc895bf449a81ee08741a3d3cd8.pdf",
+            "Paper 3": "https://document.grail.moe/34e133622b1442b3bdf8b92a5a509e13.pdf",
+            "Paper 4": "https://document.grail.moe/81242dbfb0d74d8880c941484d5f0047.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/4f34caf281db4e479007d79d46c4e844.pdf",
+            "Paper 2 Answer key": "https://document.grail.moe/9ea02c14ae004ea4af9caaa9cdafcdaf.pdf",
+            "Paper 3 Answer Key": "https://document.grail.moe/1cdac89e46c841c5ba8823e0c37853ea.pdf",
+            "Paper 4 Answer Key": "https://document.grail.moe/a5bcadf3adf54a6ea4e3e90a61b18698.pdf"
         }
-    }
-    } 
+    
+
+      }
+    },
 },
-  "h2-biology": { name: "H2 Biology", years: {} },
-  "h2-physics": { name: "H2 Physics", years: {} },
-  "h1-gp": { name: "H1 General Paper", years: {} }
-};
+    "h2-biology": { name: "H2 Biology", years: {} },
+    "h2-physics": { name: "H2 Physics", years: {} },
+    "h1-gp": { name: "H1 General Paper", years: {} }
+  };
 
 const YEARS = [2020, 2021, 2022, 2023, 2024, 2025, 2026];
