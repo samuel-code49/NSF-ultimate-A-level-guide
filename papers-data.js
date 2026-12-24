@@ -196,6 +196,12 @@ const subjects = {
             "Paper 2": "https://document.grail.moe/0e13d39f3d354d81b411b1af6d7993e0.pdf",
             "Paper 1 Answer Key": "https://document.grail.moe/ae6aa11210434f2da8c24ee126c523b4.pdf",
             "Paper 2 Answer Key": "https://document.grail.moe/96ee6dd8089d4a3fac42ec773fe01aff.pdf"
+        }, 
+        "Catholic Junior College": {
+            "Paper 1": "https://document.grail.moe/6c3357e151d4453b9a2edf62e3cfb43e.pdf",
+            "Paper 2": "https://document.grail.moe/4e15d471660341daadc9d4898a710ef3.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/4e15d471660341daadc9d4898a710ef3.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/4e15d471660341daadc9d4898a710ef3.pdf"
         }
     
     }
