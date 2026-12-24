@@ -147,6 +147,51 @@ const subjects = {
             "Paper 2 Answer Key": "https://document.grail.moe/ac1de35fac6c498f8a60374c78c3c6b4.pdf"
         }
 
+    },
+    2023: {
+        "Anglo-Chinese Junior College": {
+            "Paper 1": "https://document.grail.moe/505802da6fd7422aa26a2963ba81a1cd.pdf",
+            "Paper 2": "https://document.grail.moe/e5d04704b9f04c0da77391386ced081f.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/66f18b2bc1294b219a0d471c4dade682.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/6ae8e3207c124fee86071baef9df26c0.pdf"
+        },
+        "Eunioa Junior College": {
+            "Paper 1": "https://document.grail.moe/ee06dc7bd10e4c2dae54dab4ec98665b.pdf",
+            "Paper 2": "https://document.grail.moe/8d01b92d6df84fd4a7b742980d90f895.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/2fc6d370ba3141aa9c4d5dfac6073845.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/5931643aaf9f4b879cfaf88a42fd4311.pdf"
+        },
+        "Hwa Chong Insitution": {
+            "Paper 1": "https://document.grail.moe/831ad72fbacb414ab0a1ae194156340c.pdf",
+            "Paper 2": "https://document.grail.moe/3515b2d818884cff9a03ae3f828fda48.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/d029a40bbba3487dad265e5a5aa965cc.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/7be3220f625943e4a9a01bbf78d70c34.pdf"
+        },
+        "National Junior College": {
+            "Paper 1": "https://document.grail.moe/e7875f712120446386cb67fa1e203e0f.pdf",
+            "Paper 2": "https://document.grail.moe/e010ca94efc14b15b88e0104ca6eefbe.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/e010ca94efc14b15b88e0104ca6eefbe.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/e010ca94efc14b15b88e0104ca6eefbe.pdf"
+        },
+        "Raffles Institution": {
+            "Paper 1": "https://document.grail.moe/283a8162b3dd4ea38cf5c6947ec54a4e.pdf",
+            "Paper 2": "https://document.grail.moe/058fbb8f666d4a329e0a109948145291.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/598321bccd6a4130b81c62edad51a7ef.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/d0c26958b9964527b5c97b7814107057.pdf"
+        },
+        "Temasek Junior College": {
+            "Paper 1": "https://document.grail.moe/040d7bf2fc0949009be85e529e4c0860.pdf",
+            "Paper 2": "https://document.grail.moe/923e38e75bdf4c30bbe9789a22e045f9.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/16be80ec42a440b6b933296ecc1c0949.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/2772fee7acc641fa859015762312573a.pdf"
+        },
+        "Jurong Pioner Junior College": {
+            "Paper 1": "https://document.grail.moe/b01239cca46341ff884eb86f4cce282b.pdf",
+            "Paper 2": "https://document.grail.moe/0e13d39f3d354d81b411b1af6d7993e0.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/ae6aa11210434f2da8c24ee126c523b4.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/96ee6dd8089d4a3fac42ec773fe01aff.pdf"
+        }
+    
     }
     },
 },
