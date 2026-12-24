@@ -145,6 +145,12 @@ const subjects = {
             "Paper 2": "https://document.grail.moe/ac1de35fac6c498f8a60374c78c3c6b4.pdf",
             "Paper 1 Answer Key": "https://document.grail.moe/ac1de35fac6c498f8a60374c78c3c6b4.pdf",
             "Paper 2 Answer Key": "https://document.grail.moe/ac1de35fac6c498f8a60374c78c3c6b4.pdf"
+        },
+        "Jurong Pioneer Junior College": {
+            "Paper 1": "https://document.grail.moe/59b3cd680b8642d789163a70c7e44674.pdf",
+            "Paper 2": "https://document.grail.moe/b6f1392ff59b459ca2d933be66b2e1be.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/a5312d87230646d4bd241146060a42e8.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/e5b7173811584623a9d479ff333ebe39.pdf"
         }
 
     },
