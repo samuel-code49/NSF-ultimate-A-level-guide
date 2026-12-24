@@ -200,8 +200,8 @@ const subjects = {
         "Catholic Junior College": {
             "Paper 1": "https://document.grail.moe/6c3357e151d4453b9a2edf62e3cfb43e.pdf",
             "Paper 2": "https://document.grail.moe/4e15d471660341daadc9d4898a710ef3.pdf",
-            "Paper 1 Answer Key": "https://document.grail.moe/4e15d471660341daadc9d4898a710ef3.pdf",
-            "Paper 2 Answer Key": "https://document.grail.moe/4e15d471660341daadc9d4898a710ef3.pdf"
+            "Paper 1 Answer Key": "https://document.grail.moe/6fd050ee0c5546d780519ca5857f4ba3.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/8349b5f06bd9445f9c24cbcb840f24e0.pdf"
         }
     
     }
