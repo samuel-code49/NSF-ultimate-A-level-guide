@@ -212,7 +212,7 @@ const subjects = {
     name: "H2 Chemistry", 
     years: {
     2026: {
-        "Hwa Chong Insitution": {
+        "Hwa Chong Institution": {
             "Paper 1": "https://document.grail.moe/6743f24dc1eb47789f26f651523ea0c3.pdf"
         }
     }
