@@ -208,7 +208,16 @@ const subjects = {
     },
 },
 
-  "h2-chemistry": { name: "H2 Chemistry", years: {} },
+  "h2-chemistry": { 
+    name: "H2 Chemistry", 
+    years: {
+    2026: {
+        "Hwa Chong Insitution": {
+            "Paper 1": "https://document.grail.moe/6743f24dc1eb47789f26f651523ea0c3.pdf"
+        }
+    }
+    } 
+},
   "h2-biology": { name: "H2 Biology", years: {} },
   "h2-physics": { name: "H2 Physics", years: {} },
   "h1-gp": { name: "H1 General Paper", years: {} }
