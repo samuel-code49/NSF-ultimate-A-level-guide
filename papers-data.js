@@ -413,7 +413,7 @@ const subjects = {
             "Paper 4": "https://document.grail.moe/159692a35ae144999d5bf0a9fbbeee99.pdf?download=RVHS%20Prelim_H2_Chemistry_P4_QP.pdf",
             "Paper 1 Answer Key": "https://document.grail.moe/4152d026a46947b8a466235c58188482.pdf?download=RVHS%20Prelim_H2_Chemistry_P1-3_Soln.pdf",
             "Paper 2 Answer Key": "https://document.grail.moe/4152d026a46947b8a466235c58188482.pdf?download=RVHS%20Prelim_H2_Chemistry_P1-3_Soln.pdf",
-            "Paper 3 Answer Key": "https://document.grail.moe/4152d026a46947b8a466235c58188482.pdf?download=RVHS%20Prelim_H2_Chemistry_P1-3_Soln.pdf"
+            "Paper 3 Answer Key": "https://document.grail.moe/4152d026a46947b8a466235c58188482.pdf?download=RVHS%20Prelim_H2_Chemistry_P1-3_Soln.pdf",
             "Paper 4 Answer Key": "https://document.grail.moe/96d11fa8fc4a4e598202ed4780f3ed51.pdf?download=RVHS%20Prelim_H2_Chemistry_P4_Soln.pdf"
         },
         "Victoria Junior College": {
