@@ -334,6 +334,108 @@ const subjects = {
         }
     
 
+      },
+      2025: {
+        "Anglo-Chinese Junior College": {
+            "Paper 1": "https://document.grail.moe/d3a6cae4e62942c999ffde9af351c8a3.pdf",
+            "Paper 2": "https://document.grail.moe/502abdbf553446279633ceffad611130.pdf",
+            "Paper 3": "https://document.grail.moe/aa5e756fee52436084c75eb61c045d17.pdf",
+            "Paper 4": "https://document.grail.moe/a6f454d18c7149e8a0996b837ceb5fc6.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/42130669418e4e1cb39dcc6f7761e22c.pdf?download=Prelim%20Paper%201%20QP%20%28with%20suggested%20solutions%29_ACJC%20H2%20Chem.pdf",
+            "Paper 2 Answer key": "https://document.grail.moe/20304cdb87f24295a1b6910bf96b183d.pdf?download=Prelim%20Paper%202%20-%20Suggested%20Solutions_ACJC%20H2%20Chem.pdf",
+            "Paper 3 Answer Key": "https://document.grail.moe/c6ce05c9c62f442f8c40a93c02f3add9.pdf?download=Prelim%20Paper%203%20Solutions_ACJC%20H2%20Chem%20.pdf",
+            "Paper 4 Answer Key": "https://document.grail.moe/05e02e1eb6304a6288ff4b649b59f694.pdf"
+        },
+        "Eunoia Junior College": {
+            "Paper 1": "https://document.grail.moe/e27d506d91fb46e59d7384e61aa19d27.pdf",
+            "Paper 2": "https://document.grail.moe/c83d6a8b7f7f4283aea1f76d658c560e.pdf",
+            "Paper 3": "https://document.grail.moe/c9546c9adcb341758b4b2a5460041ee0.pdf",
+            "Paper 4": "https://document.grail.moe/2170e987ff654e05be0e3afb6dc39ae7.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/e8b5cb192c8049039c6fdad98d362210.pdf?download=EJC%20Prelim%20P1_Worked_Solution.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/780e1c11896d4601b05ac5673e73def9.pdf",
+            "Paper 3 Answer Key": "https://document.grail.moe/30c2c35010f3425b831b14eae0a053a3.pdf",
+            "Paper 4 Answer Key": "https://document.grail.moe/6b19182934c04743a74d52c83d506ec9.pdf"
+        },
+        "Hwa Chong Institute": {
+            "Paper 1": "https://document.grail.moe/0839173ee864446e8d614b5606ffac61.pdf",
+            "Paper 2": "https://document.grail.moe/3327c2fa67324d689c211ece2da0c01b.pdf",
+            "Paper 3": "https://document.grail.moe/7da1ee379e3345dcb7f7aa818e3b61df.pdf",
+            "Paper 4": "",
+            "Paper 1 Answer Key": "https://document.grail.moe/7919875eed4f490ca8f164366e53fd0d.pdf?download=2025%20Prelim%20P1%20Teaching%20Solutions_H2%20Chem_HCI.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/a834f000109e4b749a263c3bf63a4d02.pdf",
+            "Paper 3 Amswer Key": "https://document.grail.moe/976ac378679d4b11b23995d99c11be85.pdf",
+            "Paper 4 Answer Key": "",
+        },
+        "National Junior College": {
+            "Paper 1": "https://document.grail.moe/fda7faf9a5124b98a395d8d07254d4b4.pdf",
+            "Paper 2": "https://document.grail.moe/143d33c97fe2401687d2893903dafa47.pdf",
+            "Paper 3": "https://document.grail.moe/9878a872aced440484de3c45eb8482d6.pdf?download=NJC_2025_H2_Chemistry_Prelim_P3_QP.pdf",
+            "Paper 4": "https://document.grail.moe/828c6f3aeb08442e8137836416830620.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/2b4af931e5654d9dab22af4b0d5a777f.pdf?download=NJC_2025_H2_Chemistry_Prelim_P1_Ans.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/2057b303906f4f2ba2820acff67b18c0.pdf?download=NJC_2025_H2_Chemistry_Prelim_P2_Ans.pdf",
+            "Paper 3 Answer Key": "https://document.grail.moe/e20edff8b360439fafcc92c933bf09b1.pdf",
+            "Paper 4 Answer Key": "https://document.grail.moe/7b1b96aea0b549b9ac3661557a3bb548.pdf?download=NJC_2025_H2_Chemistry_Prelim_P4_Ans.pdf"
+        },
+        "Nanyang Junior College": {
+            "Paper 1": "https://document.grail.moe/b8c79e09d135407b8f17da28ee1b5a3e.pdf",
+            "Paper 2": "https://document.grail.moe/aad420e54c204177a0ca2df047694545.pdf",
+            "Paper 3": "https://document.grail.moe/150325f7996f47f2b9067629f1f9ae9a.pdf",
+            "Paper 4": "https://document.grail.moe/1beea15b5f6342a38ef7df55231410cf.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/398c658c23664fdeb155a2c3a63f5382.pdf?download=NYJC%20Prelim%20H2%20Chem%209729%20P1%20P2%20P3%20P4%20Answers.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/398c658c23664fdeb155a2c3a63f5382.pdf?download=NYJC%20Prelim%20H2%20Chem%209729%20P1%20P2%20P3%20P4%20Answers.pdf",
+            "Paper 3 Answer Key": "https://document.grail.moe/398c658c23664fdeb155a2c3a63f5382.pdf?download=NYJC%20Prelim%20H2%20Chem%209729%20P1%20P2%20P3%20P4%20Answers.pdf",
+            "Paper 4 Answer Key": "https://documentgrailmoe/398c658c23664fdeb155a2c3a63f5382pdf?download=NYJC%20Prelim%20H2%20Chem%209729%20P1%20P2%20P3%20P4%20Answerspdf"
+        },
+        "Raffles Institution": {
+            "Paper 1": "https://document.grail.moe/7d837d4a7df24d06a75d343473f00afa.pdf",
+            "Paper 2": "https://document.grail.moe/909c06c59016436295392edefc596b30.pdf",
+            "Paper 3": "https://document.grail.moe/8cd94eb65d65433a952f8f6f3ef3388d.pdf",
+            "Paper 4": "https://document.grail.moe/8ea28b3fe12e4f0db769d62493e0a571.pdf?download=2025%20RI%20H2Chem%20Prelims%20P4%20Questions.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/54230298291842ba8949e9db7328ec64.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/82ce57a5a9d54723a2faf1c0b8d54efa.pdf",
+            "Paper 3 Answer Key": "https://document.grail.moe/c493f51595f24faaaef7fe460b751dc5.pdf",
+            "Paper 4 Answer Key": "https://document.grail.moe/062f81844ef042dc89926b9dd0a69e96.pdf"
+        },
+        "River Valley High School": {
+            "Paper 1": "https://document.grail.moe/15b1ce955f0f43bb82b15bd3c0cf4c41.pdf",
+            "Paper 2": "https://document.grail.moe/156e11a2f1d84670be78738d97d2e287.pdf",
+            "Paper 3": "https://document.grail.moe/b8c3cd02e70846fb8c1c4c6dbb3f65f9.pdf", 
+            "Paper 4": "https://document.grail.moe/159692a35ae144999d5bf0a9fbbeee99.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/4152d026a46947b8a466235c58188482.pdf?download=RVHS%20Prelim_H2_Chemistry_P1-3_Soln.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/4152d026a46947b8a466235c58188482.pdf?download=RVHS%20Prelim_H2_Chemistry_P1-3_Soln.pdf",
+            "Paper 3 Answer Key": "https://document.grail.moe/4152d026a46947b8a466235c58188482.pdf?download=RVHS%20Prelim_H2_Chemistry_P1-3_Soln.pdf",
+            "Paper 4 Answer Key": "https://document.grail.moe/96d11fa8fc4a4e598202ed4780f3ed51.pdf?download=RVHS%20Prelim_H2_Chemistry_P4_Soln.pdf"
+        },
+        "St Andrew's Junior College": {
+            "Paper 1": "https://document.grail.moe/8d855961e61844ee9c3126c568faebd3.pdf",
+            "Paper 2": "https://document.grail.moe/d2c342069454491cb41a7b50c77aea5b.pdf",
+            "Paper 3": "https://document.grail.moe/b8c3cd02e70846fb8c1c4c6dbb3f65f9pdf?download=RVHS%20Prelim_H2_Chemistry_P3_QP.pdf",
+            "Paper 4": "https://document.grail.moe/159692a35ae144999d5bf0a9fbbeee99.pdf?download=RVHS%20Prelim_H2_Chemistry_P4_QP.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/4152d026a46947b8a466235c58188482.pdf?download=RVHS%20Prelim_H2_Chemistry_P1-3_Soln.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/4152d026a46947b8a466235c58188482.pdf?download=RVHS%20Prelim_H2_Chemistry_P1-3_Soln.pdf",
+            "Paper 3 Answer Key": "https://document.grail.moe/4152d026a46947b8a466235c58188482.pdf?download=RVHS%20Prelim_H2_Chemistry_P1-3_Soln.pdf"
+            "Paper 4 Answer Key": "https://document.grail.moe/96d11fa8fc4a4e598202ed4780f3ed51.pdf?download=RVHS%20Prelim_H2_Chemistry_P4_Soln.pdf"
+        },
+        "Victoria Junior College": {
+            "Paper 1": "https://document.grail.moe/72873843cf614125a31581d5df99d34c.pdf?download=2025%20H2%20Chem%20Prelim%20P1%20QP_VJC.pdf",
+            "Paper 2": "https://document.grail.moe/59c09712c387437db819106da268e2f6.pdf?download=2025%20H2%20Chem%20Prelim%20P2%20QP_VJC.pdf",
+            "Paper 3": "https://document.grail.moe/b082b8830c8942088cd40c976d59bfd4.pdf?download=2025%20H2%20Chem%20Prelim%20P3%20QP_VJC.pdf",
+            "Paper 4": "https://document.grail.moe/0b61b83268d1452c8f4a0de98ea2d51b.pdf?download=2025%20H2%20Chem%20Prelim%20P4%20QP_VJC.pdf",
+            "Paper 1 Answer Key": "https://document.grail.moe/539fee5bfe3c42218f7f82b3046a0fe8.pdf?download=2025%20H2%20Chem%20Prelim%20P1%20detailed%20ans_VJC.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/3bc24270a7fb41e593c44e9e29618384.pdf?download=2025%20H2%20Chem%20Prelim%20P2%20Answers_VJC.pdf",
+            "Paper 3 Answer Key": "https://document.grail.moe/8c1885312e8047b5979090f1b0bada31.pdf?download=2025%20H2%20Chem%20Prelim%20P3%20Answers_VJC.pdf",
+            "Paper 4 Answer Key": "https://document.grail.moe/a4b0e938e0424085960e281c7afed949.pdf?download=2025%20H2%20Chem%20Prelim%20P4%20Answers_VJC.pdf"
+        },
+        "Dunman High School": {
+            "Paper 1": "https://document.grail.moe/f15140b772ed4f1690e292100063c00e.pdf?download=2025%20DHS%20H2%20Prelim%20Paper%201%20QP.pdf",
+            "Paper 2": "https://document.grail.moe/9defa99fca2d41f68676085ab0015a50.pdf?download=2025%20DHS%20H2%20Chem%20Prelim%20Paper%202_QP.pdf",
+            "Paper 3": "https://document.grail.moe/c30c24edaa994e68ad81a49eab43c0af.pdf?download=2025%20DHS%20H2%20Chem%20Prelim%20Paper%203_QP.pdf",
+            "Paper 4": "https://document.grail.moe/a769dd24813c4cd9884400dc597a8105.pdf?download=2025%20DHS%20H2%20Chem%20Prelim%20P4_QP.pdf",
+            "Paper 1 Answer Key": "",
+            "Paper 2 Answer Key": "",
+            "Paper 3 Answer Key": "",
+            "Paper 4 Answer Key": "",
+        }
       }
     },
 },
