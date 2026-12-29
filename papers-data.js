@@ -892,4 +892,4 @@ const subjects = {
     "h1-gp": { name: "H1 General Paper", years: {} }
   };
 
-const YEARS = [2020, 2021, 2022, 2023, 2024, 2025, 2026];
+const YEARS = [2021, 2022, 2023, 2024, 2025, 2026];
