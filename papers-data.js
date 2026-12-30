@@ -940,8 +940,137 @@ const subjects = {
                     "Paper 2 Answer Key": "https://document.grail.moe/032178a27cb643d79002806b8273013f.pdf",
                     "Paper 3 Answer Key": "https://document.grail.moe/182292c050354589bf2298cca89a002c.pdf",
                     "Paper 4 Answer Key": "https://document.grail.moe/6255b422445e4519b0585a387f59ec5c.pdf"
+                },
+                "Nanyang Junior College": {
+                    "Paper 1": "https://document.grail.moe/3b158f4940de42b8a31fd45b52a7df45.pdf",
+                    "Paper 2": "https://document.grail.moe/cffa7bf03146431fbc7112f512bc9f61.pdf",
+                    "Paper 3": "https://document.grail.moe/88b3c80f4677436a9f59ac22da5a72cf.pdf",
+                    "Paper 4": "",
+                    "Paper 1 Answer Key": "https://document.grail.moe/35c293e76e1543188bc8bb425fd92e70.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/65810a4795ba44098757f900e58ed603.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/8e91de43ced1465b82d84b057c5126f2.pdf",
+                    "Paper 4 Answer Key": "",
+                },
+                "Raflles Institute": {
+                    "Paper 1": "https://document.grail.moe/9228ac3d87ea4c1b93d1b4906b1c69e5.pdf",
+                    "Paper 2": "https://document.grail.moe/1bf3453fe3254251988fa6c5dd9fa033.pdf",
+                    "Paper 3": "https://document.grail.moe/5576cbfde49d45c6a782f52bef549051.pdf",
+                    "Paper 4": "https://document.grail.moe/c336ca4ea5fc4c9d8f013fcc70991471.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/0d5cd62f28be4ec28f743e205e95636c.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/1e9bf002384e47d181431cc5e6928562.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/2de346ab077d478da06f3b3d31e8f227.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/38880bc72ebc4bc88ca0c57bbb930f15.pdf"
+                },
+                "Victoria Junior College": {
+                    "Paper 1": "https://document.grail.moe/a88964310b7043598798526bf912ad24.pdf",
+                    "Paper 2": "https://document.grail.moe/515a64f7b0d24da4bd237fb9273207f4.pdf",
+                    "Paper 3": "https://document.grail.moe/a8fc073a0acd4fb7bee74c0a0d2640dc.pdf",
+                    "Paper 4": "https://document.grail.moe/bd464b993e08458aa34388fdf64c2a4d.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/896b7b477a4149c2b38992571f52f8d9.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/3a07199555d4431e9e325bf81aec41ae.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/f91878284bce45009d89e79d4a615056.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/cf43e38cf6a5443b8de1e748c76d9f84.pdf"
+                },
+                "Temasek Junior College": {
+                    "Paper 1": "https://document.grail.moe/664b386e90264d10b50a58797abbc037.pdf",
+                    "Paper 2": "https://document.grail.moe/19f823963c244d21a1d06fecdf326e2f.pdf",
+                    "Paper 3": "https://document.grail.moe/ba324b7645fd468da42f8869163363ca.pdf",
+                    "Paper 4": "https://document.grail.moe/3c3c54ef51e2459698558dbfb05abdb9.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/7f71fa39de754ae496d2563cfdb911ec.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/36454fdf081c42c3b35d9231624d62b3.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/143842a37b13459ca920c81ee5c6972a.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/0b033df14c544547998910d2b52f1bdc.pdf"
                 }
-
+            },
+            2025: {
+                "Raffles Institute": {
+                    "Paper 1": "https://document.grail.moe/069d30bf4fb14433a1caa2cdab44a53b.pdf",
+                    "Paper 2": "",
+                    "Paper 3": "https://document.grail.moe/f41d913ec0944f7ba6657e1ef622a55c.pdf",
+                    "Paper 4": "https://document.grail.moe/739853ee087f4e7996e3ce401dd20b6b.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/f4e620d2d7274548823a4b87925388a8.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/15137782a7e1476f85f05b76f2601f00.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/0e9b8d074cbb40cfa52bfad2dd2bcda5.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/14c3b8aae9bb40d3af8e7528830eeb38.pdf"
+                },
+                "Nanyang Junior College": {
+                    "Paper 1": "https://document.grail.moe/09648a367f6e48158d1ac73d53fca728.pdf",
+                    "Paper 2": "https://document.grail.moe/eff19e008fe448cbbdf388558132b88e.pdf",
+                    "Paper 3": "https://document.grail.moe/9ea5b45ed8264bf6b155df1ae7d0b526.pdf",
+                    "Paper 4": "https://document.grail.moe/85cfcde33bf34c178c4e430b1c1162f9.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/4a17b89555ac4dffa533e0d5d68d46ed.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/45734cf0557049488df411dd5afd9fe1.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/071f2876b3f84bf89216442a7e999d6d.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/f8c2a5514855492ab3162b019d7e8fd4.pdf"
+                },
+                "Temasek Junior College": {
+                    "Paper 1": "https://document.grail.moe/4fd16d4402a54448bfd5c5383f3c0a1b.pdf",
+                    "Paper 2": "https://document.grail.moe/76221acadf594115b4a9e73ecea1d08f.pdf",
+                    "Paper 3": "https://document.grail.moe/324a25ce64e648c4992f2d034dfc5252.pdf",
+                    "Paper 4": "",
+                    "Paper 1 Answer Key": "https://document.grail.moe/d9983e0ba4e245fb922ece0ed9c4174c.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/4cd62cbb5a284281b1b272baa996685c.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/02c2fe6cd2ce4ddda58b2843cd37129f.pdf",
+                    "Paper 4 Answer Key": ""
+                },
+                "Anderson-Serangoon Junior College": {
+                    "Paper 1": "",
+                    "Paper 2": "https://document.grail.moe/2ae460e1a3f44fa18bf9255274ca850a.pdf",
+                    "Paper 3": "https://document.grail.moe/91f19f7ebb5e46d2bbc03050cc07665b.pdf",
+                    "Paper 4": "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "https://document.grail.moe/9a6bea87058c41ba94f60e735b937131.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/04264205788f4e5aa2bc0e261626bdc7.pdf",
+                    "Paper 4 Answer Key": ""
+                },
+                "Victoria Junior College": {
+                    "Paper 1": "https://document.grail.moe/a26ac26de29a4c66896906d5fc0aad83.pdf",
+                    "Paper 2": "https://document.grail.moe/a19f86061b62410da8e15cd06cc4b798.pdf",
+                    "Paper 3": "https://document.grail.moe/72bed7d7b52546958ef92b7aa9eb6160.pdf",
+                    "Paper 4": "",
+                    "Paper 1 Answer Key": "https://document.grail.moe/be1e0b75893c4ccaacd87a58aff1f0f3.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/ea9843f038ca4524a31d588eff41b99a.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/52b216bba39943ac9f3904d26a74f2ee.pdf",
+                    "Paper 4 Answer Key": ""
+                },
+                "Eunioa Junior College": {
+                    "Paper 1": "https://document.grail.moe/dfba3f05c0184f94a3e29f9c102b78e3.pdf",
+                    "Paper 2": "",
+                    "Paper 3": "https://document.grail.moe/7743e4cb1935446f812bf5c81e100bfe.pdf",
+                    "Paper 4": "https://document.grail.moe/d5e74a755f7c4b2ebb7b0fa9587439b7.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/eb5ba634a82548d79cd3c59405feced9.pdf",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "https://document.grail.moe/feb7db4d498a45fc8c066bfecfe9674d.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/f4737dcd50cf4b699af43fcad393cebd.pdf"
+                },
+                "Catholic Junior College": {
+                    "Paper 2": "https://document.grail.moe/3f3d329ecac94060a0377415a411f28c.pdf",
+                    "Paper 3": "https://document.grail.moe/7804bb802a6c444980833b08c0aa32a6.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/3acf4636baae492b897819ec700ff057.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/7708142113f04bd2a0a0e8a26de1a00a.pdf"
+                },
+                "St Andrew's Junior College": {
+                    "Paper 2": "https://document.grail.moe/dac509606dfb4630a05f3c268e731ca0.pdf",
+                    "Paper 3": "https://document.grail.moe/a940e473e7fb4b56ad15d148d4c24055.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/0edf8f64817448a1afea97d1db5dcb8b.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/106419cd32f9405fbf08373da9ddb4d5.pdf"
+                },
+                "Jurong Pioneer Junior College": {
+                    "Paper 2": "https://document.grail.moe/5bcd75a104ff46c8bfcdb215b721c93d.pdf",
+                    "Paper 3": "https://document.grail.moe/cb1e66f5a1984a2e969148cae298ceb0.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/5b0efeb4b66d41d4be7dc28fc34119d5.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/8ec2ea5595c24701827b27bc3bcf6290.pdf"
+                },
+                "Dunman High School": {
+                    "Paper 1": "https://document.grail.moe/0931fb5af67f45f7beeab0fad31c93be.pdf",
+                    "Paper 2": "https://document.grail.moe/aae257a75aa34517be66e6483bde3372.pdf",
+                    "Paper 3": "https://document.grail.moe/da116e88cc9043d78f2045436f847ba1.pdf",
+                    "Paper 4": "https://document.grail.moe/4b04cdd7f7b44f00acac07e708be4de1.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/0931fb5af67f45f7beeab0fad31c93be.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/aae257a75aa34517be66e6483bde3372.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/4b04cdd7f7b44f00acac07e708be4de1.pdf",
+                    "Paper 4 Answer Key": ""
+                }
             }
     },
 },
