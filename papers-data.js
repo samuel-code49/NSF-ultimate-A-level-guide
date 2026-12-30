@@ -900,7 +900,48 @@ const subjects = {
                     "Paper 2 Answer Key": "https://document.grail.moe/5411241abac2400c901cdb6e8cf1374f.pdf?download=2026%20HCI%209477%20H2%20Bio%20Prelim%20P2%20MS.pdf",
                     "Paper 3 Answer Key": "https://document.grail.moe/40ae1a15eb5847afa74a39caf97e401d.pdf?download=2026%20HCI%209477%20H2%20Bio%20Prelim%20P3%20MS.pdf",
                     "Paper 4 Answer Key": "https://document.grail.moe/a72f712558c1488f8fd8bcfe04eca2e8.pdf?download=2026%20HCI%209477%20H2%20Biology%20Prelim%20P4%20MS.pdf"
+                },
+                "Anglo-Chinese Junior College": {
+                    "Paper 1": "https://document.grail.moe/b427c69a2c494c37b28a95bc285b0c87.pdf",
+                    "Paper 2": "https://document.grail.moe/04ed7ee854004726b3f22f2caea0328e.pdf",
+                    "Paper 3": "https://document.grail.moe/0da85e07d19d47b0bfabf92dc4498d4f.pdf",
+                    "Paper 4": "https://document.grail.moe/54fb383805894f6f94a66980fdd2ff8d.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/52de3989720048f5ac3371b5be82e8ea.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/6482020bb411487290f7e344386f785b.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/514afb6a487b4146913b806b0e87f92d.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/eafb083bff4445d581c4e6438ba89e69.pdf",
+                },
+                "Catholic Junior College": {
+                    "Paper 1": "https://document.grail.moe/4d38c3edb6bd41dcb526d7156f2782a0.pdf",
+                    "Paper 2": "https://document.grail.moe/d640144b913a49bab0fe6dc4cf15a193.pdf",
+                    "Paper 3": "https://document.grail.moe/943ee635f91e4151b39efa85a2de6eae.pdf",
+                    "Paper 4": "https://document.grail.moe/9eb766caa58a460aad4b9b0fcc06354c.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/4ac96f5fd7554d7597f2f694bea0477b.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/6867c7a572414af1bdf9d9c63f67676c.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/6a0ed08d6b1c43a894a1d4e1b9bb80e3.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/1551fb3e741d432db42e4f750df15c7e.pdf"
+                },
+                "Eunioa Junior College": {
+                    "Paper 1": "https://document.grail.moe/7f3fad5314304af7977f2cc8531a7063.pdf",
+                    "Paper 2": "https://document.grail.moe/32143be995c043eaa26b294beaf13258.pdf",
+                    "Paper 3": "https://document.grail.moe/9abfeb594812429a8c47556493570591.pdf",
+                    "Paper 4": "https://document.grail.moe/e1996eda60f24665951499548e13e4a3.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/2251107e32024a26b5baea3cc788ae84.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/a6c8320ab43945edb882ee9945c7bf0d.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/f344386b5c514f5690772638c649fb91.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/a47817e0a27a46678efe73a5df0dcdd6.pdf"
+                },
+                "National Junior College": {
+                    "Paper 1": "https://document.grail.moe/588a2c2f4759482389e34a55391395be.pdf",
+                    "Paper 2": "https://document.grail.moe/b1fff4c3817249fda104aeb570182c62.pdf",
+                    "Paper 3": "https://document.grail.moe/6d617d5b69584d45b13cb439728c5995.pdf",
+                    "Paper 4": "https://document.grail.moe/7515457417d64926905c06918fec2ab0.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/3b0e17d6b5bd40cc981cf64926eb100d.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/032178a27cb643d79002806b8273013f.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/182292c050354589bf2298cca89a002c.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/6255b422445e4519b0585a387f59ec5c.pdf"
                 }
+
             }
     },
 },
