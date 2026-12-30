@@ -887,7 +887,23 @@ const subjects = {
     }
 },
   },
-    "h2-biology": { name: "H2 Biology", years: {} },
+    "h2-biology": { 
+        name: "H2 Biology", 
+        years: {
+            2026: {
+                "Hwa Chong Institute": {
+                    "Paper 1": "https://document.grail.moe/de8c2cffb39d45c0906dc40224475e70.pdf?download=2026%20HCI%209477%20H2%20Bio%20Prelim%20P1%20QP.pdf",
+                    "Paper 2": "https://document.grail.moe/4086c46275554001987f1fecc74ebaf5.pdf?download=2026%20HCI%209477%20H2%20Bio%20Prelim%20P2%20QP.pdf",
+                    "Paper 3": "https://document.grail.moe/88b3c80f4677436a9f59ac22da5a72cf.pdf?download=2026%20NYJC%20J2%20H2%20Biology%20Prelims%20P3%20QP.pdf",
+                    "Paper 4": "https://document.grail.moe/e98a8167726e42db82a7ac34b70bd7a3.pdf?download=2026%20HCI%209477%20H2%20Biology%20Prelim%20P4%20QP.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/30c390f5a68c46fbb8d8627f14a53ebe.pdf?download=2026%20HCI%209477%20H2%20Bio%20Prelim%20P1.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/5411241abac2400c901cdb6e8cf1374f.pdf?download=2026%20HCI%209477%20H2%20Bio%20Prelim%20P2%20MS.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/40ae1a15eb5847afa74a39caf97e401d.pdf?download=2026%20HCI%209477%20H2%20Bio%20Prelim%20P3%20MS.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/a72f712558c1488f8fd8bcfe04eca2e8.pdf?download=2026%20HCI%209477%20H2%20Biology%20Prelim%20P4%20MS.pdf"
+                }
+            }
+    },
+},
     "h2-physics": { name: "H2 Physics", years: {} },
     "h1-gp": { name: "H1 General Paper", years: {} }
   };
