@@ -79,6 +79,15 @@
 
     let selectedSchool = null;
 
+    function isSchoolDone(school) {
+  const papers = Object.keys(yearSchools[school] || {});
+  if (papers.length === 0) return false;
+  return papers.every((label) => {
+    const key = `${subjectKey}-${year}-${school}-${label}`;
+    return localStorage.getItem(key) === "true";
+  });
+}
+
     function render() {
       if (!subj || !year) {
         contentEl.innerHTML = `
@@ -93,6 +102,9 @@
         const schoolBtns = schoolNames
           .map((school) => {
             const safeSchool = school.replace(/'/g, "\\'");
+            const doneStyle = isSchoolDone(school)
+              ? 'style="background-color: #d4edda; color: #155724; border-color: #28a745;"'
+              : "";
             return `<div class="filter-item"><button type="button" onclick="openSchool('${safeSchool}')">${school}</button></div>`;
           })
           .join("");
