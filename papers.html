@@ -140,7 +140,7 @@ contentEl.innerHTML = `
       selectedSchool = null;
       render();
     }
-    contentEL.addEventListener("change", (e) => {
+    contentEl.addEventListener("change", (e) => {
       if (e.target.classList.contains("paper-check")) {
         const key = e.target.dataset.key;
         localStorage.setItem(key, e.target.checked);
