@@ -114,10 +114,13 @@ contentEl.innerHTML = `
       const paperItems = yearSchools[selectedSchool] || {};
       const linksHTML = Object.entries(paperItems)
         .map(([label, url]) => {
+          const key = `${subjectKey}-${year}-${selectedSchool}-${label}`;
+          const isChecked = localStorage.getItem(key) === "true" ? "checked" : ""; 
+
           if (!url) {
-            return `<div class="filter=item">${label} (link not added yet)</div>`;
-          }
-          return `<div class="filter=item"><a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a></div>`;
+            return `<div class="filter=item"><label><input type="checkbox" class="paper-check" data-key="${key}"${isChecked} /> ${label} (link not added yet)</label></div>`;
+          }     
+          return `<div class="filter=item"><label><input type="checkbox" class="paper-check" data-key="${isChecked} /> <a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a></label></div>`;
         })
         .join("");
 
@@ -137,6 +140,12 @@ contentEl.innerHTML = `
       selectedSchool = null;
       render();
     }
+    contentEL.addEventListener("change", (e) => {
+      if (e.target.classList.contains("paper-check")) {
+        const key = e.target.dataset.key;
+        localStorage.setItem(key, e.target.checked);
+      }
+    });
 
     const searchInput = document.getElementById("searchInput");
 
