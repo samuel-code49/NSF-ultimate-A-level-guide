@@ -1150,12 +1150,12 @@ const subjects = {
                     "Paper 4": "https://document.grail.moe/957eab0fa5df427982ef8cb45ec60d49.pdf",
                     "Paper 1 Answer Key": "",
                     "Paper 2 Answer Key": "https://document.grail.moe/9019ebdc2eb3425e87fbea06bc1b7693.pdf",
-                    "Paper 3 Answer Key": "https://document.grail.moe/724068f4e316481fa265ee7b6f7b050f.pdf"
+                    "Paper 3 Answer Key": "https://document.grail.moe/724068f4e316481fa265ee7b6f7b050f.pdf",
                     "Paper 4 Answer Key": "https://document.grail.moe/9bb11c2f8c404a7da2fc07a5791a76da.pdf"
                 },
                 "Eunioa Junior College": {
                     "Paper 1": "https://document.grail.moe/71620ef5469a48c68d59475446685986.pdf",
-                    "Paper 2": "https://document.grail.moe/be65571cf475458b9fb3efab4a12f00c.pdf"
+                    "Paper 2": "https://document.grail.moe/be65571cf475458b9fb3efab4a12f00c.pdf",
                     "Paper 3": "https://document.grail.moe/68daedfe088d4d159509e39a1dbead21.pdf",
                     "Paper 4": "https://document.grail.moe/a56fb9b81cb24a10b3e2fcb96a0b1e79.pdf",
                     "Paper 1 Answer Key": "https://document.grail.moe/15c35e75eab44693bd957480a4fcd6c3.pdf",
@@ -1189,7 +1189,7 @@ const subjects = {
                     "Paper 1": "https://document.grail.moe/df63ac8e0c50430c9c09ae89e8058717.pdf",
                     "Paper 2": "https://document.grail.moe/8b060f380159449b8e254dc92a52a6dc.pdf",
                     "Paper 3": "https://document.grail.moe/68ac56b8d9e44df3817a3a25d0cbda3c.pdf",
-                    "Paper 4": "https://document.grail.moe/18501de89f3746a38ecfebc407b67784.pdf"
+                    "Paper 4": "https://document.grail.moe/18501de89f3746a38ecfebc407b67784.pdf",
                     "Paper 1 Answer Key": "https://document.grail.moe/7bc55b28cc0943ee82e0c1db5b70d710.pdf",
                     "Paper 2 Answer Key": "https://document.grail.moe/7bc55b28cc0943ee82e0c1db5b70d710.pdf",
                     "Paper 3 Answer Key": "https://document.grail.moe/7bc55b28cc0943ee82e0c1db5b70d710.pdf",
