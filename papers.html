@@ -159,7 +159,11 @@ searchInput.addEventListener("input", () => {
   });
 });
 
+try{
     render();
+}   catch (err) {
+    contentEL.innerHTML = `<pre style="color:red; white-space:pre-wrap;">${err.name}: ${err.message}</pre>`;
+} 
   </script>
 </body>
 </html>
