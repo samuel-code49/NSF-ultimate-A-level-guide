@@ -118,7 +118,7 @@ contentEl.innerHTML = `
           const isChecked = localStorage.getItem(key) === "true" ? "checked" : ""; 
 
           if (!url) {
-            return `<div class="filter=item"><label><input type="checkbox" class="paper-check" data-key="${key}"${isChecked} /> ${label} (link not added yet)</label></div>`;
+            return `<div class="filter=item"><label><input type="checkbox" class="paper-check" data-key="${key}" ${isChecked} /> ${label} (link not added yet)</label></div>`;
           }     
           return `<div class="filter=item"><label><input type="checkbox" class="paper-check" data-key="${key}" ${isChecked} /> <a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a></label></div>`;
         })
