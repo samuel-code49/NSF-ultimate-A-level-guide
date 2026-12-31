@@ -1189,7 +1189,7 @@ const subjects = {
                     "Paper 1": "https://document.grail.moe/df63ac8e0c50430c9c09ae89e8058717.pdf",
                     "Paper 2": "https://document.grail.moe/8b060f380159449b8e254dc92a52a6dc.pdf",
                     "Paper 3": "https://document.grail.moe/68ac56b8d9e44df3817a3a25d0cbda3c.pdf",
-                    "Paper 4": "https://document.grail.moe/18501de89f3746a38ecfebc407b67784.pdf",
+                    "Paper 4": "https://document.grail.moe/18501de89f3746a38ecfebc407b67784.pdf",   
                     "Paper 1 Answer Key": "https://document.grail.moe/7bc55b28cc0943ee82e0c1db5b70d710.pdf",
                     "Paper 2 Answer Key": "https://document.grail.moe/7bc55b28cc0943ee82e0c1db5b70d710.pdf",
                     "Paper 3 Answer Key": "https://document.grail.moe/7bc55b28cc0943ee82e0c1db5b70d710.pdf",
@@ -1303,6 +1303,40 @@ const subjects = {
                     "Paper 1 Answer Key": "https://document.grail.moe/b5b39a553d27420c95d95e4eee1442aa.pdf?download=ACJC%20H2%20Bio%20Prelim%20P1_compiled_Ans.pdf",
                     "Paper 2 Answer Key": "https://document.grail.moe/a7be8e7712a249b1becf3caf1cf493d7.pdf?download=ACJC%202023%20H2%20Bio%20Prelim%20Paper%202_Answers.pdf",
                     "Paper 3 Answer Key": "https://document.grail.moe/85d8cb0835cc437bb9b7a82b82bbe9e1.pdf?download=ACJC%202023%20H2%20Bio%20Prelim%20P3_ANSWERs.pdf",
+                    "Paper 4 Answer Key": ""
+                }
+            },
+            2022: {
+                "Anderson-Serangoon Junior College": {
+                    "Paper 1": "",
+                    "Paper 2": "https://document.grail.moe/d3342ee9d96a4b5aa6c51f3449d1ba33.pdf",
+                    "Paper 3": "https://document.grail.moe/a9d9f55013944e7e81d38d8078a50662.pdf",
+                    "Paper 4": "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "https://document.grail.moe/dbef871a8f044bbc9b6a487c2253d9fc.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/f265f1aa7fac42ea80c35115884a107c.pdf",
+                    "Paper 4 Answer Key": ""
+                },
+                "Hwa Chong Institute": {
+                    "Paper 1": "https://document.grail.moe/7d6741397d814664b564c2d4a651745b.pdf?download=2022%20HCI%20JC2%20H2%20Biology%20Prelims%20Paper%201%20QP.pdf",
+                    "Paper 2": "https://document.grail.moe/76f3c2dc312b451d9edec8ac93b5f217.pdf?download=2022%20HCI%20JC2%20H2%20Biology%20Prelims%20Paper%202%20QP.pdf",
+                    "Paper 3": "https://document.grail.moe/8715e09a2588499ea25a42f903635787.pdf?download=2022%20HCI%20JC2%20H2%20Biology%20Prelims%20Paper%203%20QP.pdf",
+                    "Paper 4": "https://document.grail.moe/01dd0cf5e73e4c469db9cdf87288db46.pdf?download=2022%20HCI%20JC2%20H2%20Biology%20Prelims%20Paper%204%20QP.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/19060328046d4e1682479f6998e9a35c.pdf?download=2022%20HCI%20JC2%20H2%20Biology%20Prelims%20Paper%201%20MS.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/1b47d6959e844e4280028db1c436c607.pdf?download=2022%20HCI%20JC2%20H2%20Biology%20Prelims%20Paper%202%20MS.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/f5092f058393467db46720d7a39c79d1.pdf?download=2022%20HCI%20JC2%20H2%20Biology%20Prelims%20Paper%203%20MS.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/32bb123077034f9980ff1cab2c2d929a.pdf?download=2022%20HCI%20JC2%20H2%20Biology%20Prelims%20Paper%204%20MS.pdf"
+                }
+            },
+            2021: {
+                "Victoria Junior College": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4": "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
                     "Paper 4 Answer Key": ""
                 }
             }
