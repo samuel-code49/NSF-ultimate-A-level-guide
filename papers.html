@@ -93,7 +93,7 @@
         const schoolBtns = schoolNames
           .map((school) => {
             const safeSchool = school.replace(/'/g, "\\'");
-            return `<div><button type="button" onclick="openSchool('${safeSchool}')">${school}</button></div>`;
+            return `<div class="filter-item"><button type="button" onclick="openSchool('${safeSchool}')">${school}</button></div>`;
           })
           .join("");
 
@@ -115,9 +115,9 @@ contentEl.innerHTML = `
       const linksHTML = Object.entries(paperItems)
         .map(([label, url]) => {
           if (!url) {
-            return `<div>${label} (link not added yet)</div>`;
+            return `<div class="filter=item">${label} (link not added yet)</div>`;
           }
-          return `<div><a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a></div>`;
+          return `<div class="filter=item"><a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a></div>`;
         })
         .join("");
 
@@ -137,6 +137,18 @@ contentEl.innerHTML = `
       selectedSchool = null;
       render();
     }
+
+    const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("input", () => {
+  const query = searchInput.value.trim().toLowerCase();
+  const items = contentEl.querySelectorAll(".filter-item");
+
+  items.forEach((item) => {
+    const matches = item.textContent.toLowerCase().includes(query);
+    item.style.display = matches ? "" : "none";
+  });
+});
 
     render();
   </script>
