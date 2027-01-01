@@ -204,6 +204,18 @@ const subjects = {
             "Paper 2 Answer Key": "https://document.grail.moe/8349b5f06bd9445f9c24cbcb840f24e0.pdf"
         }
     
+    }, 
+    2022: {
+        "Raffles Institution": {
+            "Paper 1 + Answer Key": "https://document.grail.moe/574e5272f7fa4240b58605886b001980.pdf",
+            "Paper 2 + Answer Key": "https://document.grail.moe/775463bb112d4e90b62264fb67c88c06.pdf"
+        }, 
+        "St Andrew's Junior College": {
+            "Paper 1": "https://document.grail.moe/dfe2a9359eac456eab08582b9048d060.pdf",
+            "Paper 2": "https://document.grail.moe/d42026e56c4349f5b4a94f6ac12251b2.pdf",
+            "Paper 1 Answer key": "https://document.grail.moe/3b33f838ff964d5da2dbefb630b56905.pdf",
+            "Paper 2 Answer Key": "https://document.grail.moe/82adb1929a664f15bc13361406b665e8.pdf"
+        }
     }
     },
 },
