@@ -112,11 +112,12 @@
       for (const [subjectKey, subjData] of Object.entries(subjects)) {
         const subjectName = subjData.name || subjectKey;
         const yearsObj = subjData.years || {};
-        const completedPapers = [];
+        const completedPapers = [];   
 
         for (const [year, schoolsObj] of Object.entries(yearsObj)) {
           for (const [school, papersObj] of Object.entries(schoolsObj || {})) {
             for (const label of Object.keys(papersObj || {})) {
+                if (/answer\s*key/i.test(label)) continue;
               const checkKey = `${subjectKey}-${year}-${school}-${label}`;
               if (localStorage.getItem(checkKey) === "true") {
                 const scoreKey = `score-${subjectKey}-${year}-${school}-${label}`;

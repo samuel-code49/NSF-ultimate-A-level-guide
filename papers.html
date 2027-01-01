@@ -127,9 +127,12 @@ contentEl.innerHTML = `
       const linksHTML = Object.entries(paperItems)
         .map(([label, url]) => {
           const key = `${subjectKey}-${year}-${selectedSchool}-${label}`;
-          const isChecked = localStorage.getItem(key) === "true" ? "checked" : ""; 
+          const isChecked = localStorage.getItem(key) === "true" ? "checked" : "";   
           const savedScore = (localStorage.getItem('score-${key}') || "").replace(/"/g, "&quot;");
-          const scoreInput = '<input type="text" class="paper-score" data-score-key="score-${key}" value=${savedScore}" placeholder="e.g. 26/30" style=width: 82px; margin-left: 8px;" />';
+          const isAnswerKey = /answer\s*key/i.test(label);
+          const scoreInput = isAnswerKey
+          ? ""
+          : '<input type="text" class="paper-score" data-score-key="score-${key}" value="${savedScore}" placeholder="e.g. 26/30" style="width: 82px; margin-left: 8px;" />';
 
           if (!url) {
             return `<div class="filter=item"><label><input type="checkbox" class="paper-check" data-key="${key}" ${isChecked} /> ${label} (link not added yet)</label></div>`;
