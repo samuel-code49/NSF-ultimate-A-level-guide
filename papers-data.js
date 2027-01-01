@@ -1559,7 +1559,7 @@ const subjects = {
                 "Dunman High School": {
                     "Paper 1": "https://document.grail.moe/f50b2e8323674ab9810075fee93c7f7e.pdf?download=DHS%202026%20Prelim%20P1%20QP.pdf",
                     "Paper 2": "https://document.grail.moe/d4d4771489894be9996cf093caa20042.pdf?download=DHS%202026%20Prelim%20P2%20QP.pdf",
-                    "Paper 3": "https://document.grail.moe/b97d334baba349fd83826d5797608983.pdf?download=DHS%202026%20Prelim%20P3%20QP.pdf"
+                    "Paper 3": "https://document.grail.moe/b97d334baba349fd83826d5797608983.pdf?download=DHS%202026%20Prelim%20P3%20QP.pdf",
                     "Paper 4": "https://document.grail.moe/a1956db3613447b49b37cd757c56a65f.pdf?download=DHS%202026%20Y6%20Physics%20H2%20P4%20Prelim%20.pdf",
                     "Paper 1 Answer Key": "https://document.grail.moe/d7b1bc2ac1614bafb04195e3f00c560d.pdf?download=DHS%202026%20Prelim%20P1%20Ans.pdf",
                     "Paper 2 Answer Key": "https://document.grail.moe/38d16f8784ed446f9b1fe8797df72128.pdf?download=DHS%202026%20Prelim%20P2%20Ans.pdf",
@@ -1583,7 +1583,7 @@ const subjects = {
                     "Paper 4": "",
                     "Paper 1 Answer Key": "https://document.grail.moe/538d1f4059c34ee98ccc1754cf3c113a.pdf",
                     "Paper 2 Answer Key": "https://document.grail.moe/9a8dd839440f4aaea628331359f815c2.pdf",
-                    "Paper 3 Answer Key": "https://document.grail.moe/8a96dc013e7b47c1822140638977354d.pdf"
+                    "Paper 3 Answer Key": "https://document.grail.moe/8a96dc013e7b47c1822140638977354d.pdf",
                     "Paper 4 Answer Key": ""
                 },
                 "Anglo-Chinese Junior College": {
@@ -1679,7 +1679,7 @@ const subjects = {
                     "Paper 1 Answer Key": "https://document.grail.moe/721feb97a0274926833ce5e19a7ce3c6.pdf?download=2025%20VJC%20H2%20Phy%20Prelim%20P1%20Solution.pdf",
                     "Paper 2 Answer Key": "https://document.grail.moe/41ec24dacdc94fe09f7533264735a316.pdf?download=2025%20VJC%20H2%20Phy%20Prelim%20P2%20Solution.pdf",
                     "Paper 3 Answer Key": "https://document.grail.moe/577c4e91fd0c47f3a3967c29b3574c69.pdf?download=2025%20VJC%20H2%20Phy%20Prelim%20P3%20Solution.pdf",
-                    "Paper 4 Answer Key":
+                    "Paper 4 Answer Key": ""
                 },
                 "Temasek Junior College": {
                     "Paper 1": "https://document.grail.moe/d3a377194c8644c6afe501844ad7918c.pdf?download=TJC%202025%20H2%20Prelim%20Paper%201.pdf",
