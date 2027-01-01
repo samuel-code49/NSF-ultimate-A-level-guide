@@ -161,6 +161,8 @@ contentEl.innerHTML = `
       if (e.target.classList.contains("paper-check")) {
         const key = e.target.dataset.key;
         localStorage.setItem(key, e.target.checked);
+      } else if (e.target.classList.contains("paper-score")) {
+        localStorage.setItem(e.target.dataset.scoreKey, e.target.value);
       }
     });
 
