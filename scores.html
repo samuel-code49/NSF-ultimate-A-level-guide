@@ -70,6 +70,18 @@
     .muted {
       color: #64748b;
     }
+    .group-total-row {
+        display: flex;
+        justify-content: flex-start;
+        padding: 10px 0 4px;
+        border-top: 1px solid #e5e7eb;
+        margin-top: 4px;
+    }
+    .group-divider {
+        border: none;
+        border-top: 1px solid #cbd5e1;
+        margin: 14px 0;
+    }
   </style>
 </head>
 <body>
@@ -128,52 +140,77 @@
           }
         }
 
-        let earnedSum = 0;
-        let totalSum = 0;
-        let countedCount = 0;
+        const groupsMap = new Map();
 
-        const rowsHtml = completedPapers.length
-          ? completedPapers
-              .map((item) => {
-                const frac = parseFraction(item.savedScore);
-                if (frac) {
-                  earnedSum += frac.earned;
-                  totalSum += frac.total;
-                  countedCount += 1;
-                }
-                const displayScore = item.savedScore
-                  ? escapeHtml(item.savedScore)
-                  : `<span class="muted">No score entered</span>`;
+        for (const item of completedPapers) {
+          const groupKey = `${item.school}|||${item.year}`;
+          if (!groupsMap.has(groupKey)) {
+            groupsMap.set(groupKey, {
+              school: item.school,
+              year: item.year,
+              items: [],
+            });
+          }
+          groupsMap.get(groupKey).items.push(item);
+        }
+
+        const groupsHtml = completedPapers.length
+          ? Array.from(groupsMap.values())
+              .map((group) => {
+                let groupEarned = 0;
+                let groupTotal = 0;
+                let groupCounted = 0;
+
+                const groupRows = group.items
+                  .map((item) => {
+                    const frac = parseFraction(item.savedScore);
+                    if (frac) {
+                      groupEarned += frac.earned;
+                      groupTotal += frac.total;
+                      groupCounted += 1;
+                    }
+                    const displayScore = item.savedScore
+                      ? escapeHtml(item.savedScore)
+                      : `<span class="muted">No score entered</span>`;
+
+                    return `
+                      <div class="paper-row">
+                        <div>
+                          <strong>${escapeHtml(item.school)}</strong>
+                          <span class="muted">(${escapeHtml(item.year)})</span> —
+                          ${escapeHtml(item.label)}
+                        </div>
+                        <span class="score-badge">${displayScore}</span>
+                      </div>
+                    `;
+                  })
+                  .join("");
+
+                const groupTotalText =
+                  groupCounted > 0
+                    ? `${groupEarned}/${groupTotal} (${((groupEarned / groupTotal) * 100).toFixed(1)}%)`
+                    : "—";
 
                 return `
-                  <div class="paper-row">
-                    <div>
-                      <strong>${escapeHtml(item.school)}</strong>
-                      <span class="muted">(${escapeHtml(item.year)})</span> —
-                      ${escapeHtml(item.label)}
+                  <div class="paper-group">
+                    <div>${groupRows}</div>
+                    <div class="group-total-row">
+                      <strong>Total:</strong> ${groupTotalText}
                     </div>
-                    <span class="score-badge">${displayScore}</span>
                   </div>
                 `;
               })
-              .join("")
+              .join(`<hr class="group-divider" />`)
           : `<p class="muted">No completed papers recorded yet for ${escapeHtml(subjectName)}.</p>`;
 
         const gradeKey = `grade-${subjectKey}`;
         const savedGrade = localStorage.getItem(gradeKey) || "";
-        const rawTotalText =
-          countedCount > 0
-            ? `${earnedSum}/${totalSum} (${((earnedSum / totalSum) * 100).toFixed(1)}%)`
-            : "—";
 
         html += `
           <section class="card">
             <h2>${escapeHtml(subjectName)}</h2>
-            <div>${rowsHtml}</div>
-            <div class="summary-bar">
-              <div>
-                <strong>Raw Total:</strong> ${rawTotalText}
-              </div>
+            <div>${groupsHtml}</div>
+            <div class="summary-bar" style="justify-content: flex-end;">
               <label>
                 <strong>Grade:</strong>
                 <input
