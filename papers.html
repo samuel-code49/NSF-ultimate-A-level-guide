@@ -128,6 +128,8 @@ contentEl.innerHTML = `
         .map(([label, url]) => {
           const key = `${subjectKey}-${year}-${selectedSchool}-${label}`;
           const isChecked = localStorage.getItem(key) === "true" ? "checked" : ""; 
+          const savedScore = (localStorage.getItem('score-${key}') || "").replace(/"/g, "&quot;");
+          const scoreInput = '<input type="text" class="paper-score" data-score-key="score-${key}" value=${savedScore}" placeholder="e.g. 26/30" style=width: 82px; margin-left: 8px;" />';
 
           if (!url) {
             return `<div class="filter=item"><label><input type="checkbox" class="paper-check" data-key="${key}" ${isChecked} /> ${label} (link not added yet)</label></div>`;
@@ -152,7 +154,7 @@ contentEl.innerHTML = `
       selectedSchool = null;
       render();
     }
-    contentEl.addEventListener("change", (e) => {
+    contentEl.addEventListener("input", (e) => {
       if (e.target.classList.contains("paper-check")) {
         const key = e.target.dataset.key;
         localStorage.setItem(key, e.target.checked);
