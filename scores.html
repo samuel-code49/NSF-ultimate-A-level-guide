@@ -188,7 +188,9 @@
                   .join("");
 
                 const groupTotalText =
-                  groupCounted > 0 ? `${groupEarned}/${groupTotal}` : "0/0";
+                  groupCounted > 0 && groupTotal > 0
+                   ? `${groupEarned}/${groupTotal} (${((groupEarned / groupTotal) * 100).toFixed(1)}%)`
+                   : "0/0 (0.0%)" ;
 
                 const groupGradeKey = `grade-${subjectKey}-${group.school}-${group.year}`;  
                 const savedGroupGrade = localStorage.getItem(groupGradeKey) || "";
