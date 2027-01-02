@@ -203,25 +203,29 @@
               .join(`<hr class="group-divider" />`)
           : `<p class="muted">No completed papers recorded yet for ${escapeHtml(subjectName)}.</p>`;
 
-        const gradeKey = `grade-${subjectKey}`;
-        const savedGrade = localStorage.getItem(gradeKey) || "";
+        const groupTotalText =
+  groupCounted > 0 ? `${groupEarned}/${groupTotal}` : "0/0";
 
-        html += `
-          <section class="card">
-            <h2>${escapeHtml(subjectName)}</h2>
-            <div>${groupsHtml}</div>
-            <div class="summary-bar" style="justify-content: flex-end;">
-              <label>
-                <strong>Grade:</strong>
-                <input
-                  type="text"
-                  class="grade-input"
-                  data-grade-key="${escapeHtml(gradeKey)}"
-                  value="${escapeHtml(savedGrade)}"
-                  placeholder="e.g. A"
-                />
-              </label>
-            </div>
+const groupGradeKey = `grade-${subjectKey}-${group.school}-${group.year}`;
+const savedGroupGrade = localStorage.getItem(groupGradeKey) || "";
+
+return `
+  <div class="paper-group">
+    <div>${groupRows}</div>
+    <div class="group-total-row">
+      <div><strong>Total:</strong> ${groupTotalText}</div>
+      <label class="group-grade-label">
+        <strong>Grade:</strong>
+        <input
+          type="text"
+          class="grade-input group-grade-input"
+          data-grade-key="${escapeHtml(groupGradeKey)}"
+          value="${escapeHtml(savedGroupGrade)}"
+          placeholder="e.g. A"
+        />
+      </label>
+    </div>
+  </div>
           </section>
         `;
       }
