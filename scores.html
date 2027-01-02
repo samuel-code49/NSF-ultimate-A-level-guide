@@ -220,7 +220,7 @@ function getPaperWeight(subjectKey, label) {
 
                 const groupTotalText =
                   groupCounted > 0 && groupTotal > 0
-                   ? `${groupEarned}/${groupTotal} (${((groupEarned / groupTotal) * 100).toFixed(1)}%)`
+                   ? `${groupEarned}/${groupTotal} (${percentText})`
                    : "0/0 (0.0%)" ;
 
                 const groupGradeKey = `grade-${subjectKey}-${group.school}-${group.year}`;  
