@@ -1868,7 +1868,7 @@ const subjects = {
                     "Paper 3 Answer Key": "",
                     "Paper 4 Answer Key": "",
                 }
-            },
+            }
          }
 },
     "h1-gp": { name: "H1 General Paper", years: {} }
