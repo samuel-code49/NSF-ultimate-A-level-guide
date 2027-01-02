@@ -2,6 +2,7 @@ const subjects = {
   "h2-math": {
     name: "H2 Mathematics",
     years: {
+      2027: {},  
       2026: {
         "Raffles Institution": {
           "Paper 1": "https://document.grail.moe/7df3838a80a44a07a96d2b73326e3bec.pdf",
@@ -279,6 +280,7 @@ const subjects = {
   "h2-chemistry": { 
     name: "H2 Chemistry", 
     years: {
+    2027: {},    
     2026: {
         "Hwa Chong Institution": {
             "Paper 1": "https://document.grail.moe/6743f24dc1eb47789f26f651523ea0c3.pdf",
@@ -1050,6 +1052,7 @@ const subjects = {
     "h2-biology": { 
         name: "H2 Biology", 
         years: {
+            2027: {},
             2026: {
                 "Hwa Chong Institute": {
                     "Paper 1": "https://document.grail.moe/de8c2cffb39d45c0906dc40224475e70.pdf?download=2026%20HCI%209477%20H2%20Bio%20Prelim%20P1%20QP.pdf",
@@ -1505,6 +1508,7 @@ const subjects = {
     "h2-physics": {
          name: "H2 Physics", 
          years: {
+            2027: {},
             2026: {
                 "Hwa Chong Institution": {
                     "Paper 1": "https://document.grail.moe/b95ca93b7f404caeab02c755b6f972b7.pdf",
@@ -1864,10 +1868,10 @@ const subjects = {
                     "Paper 3 Answer Key": "",
                     "Paper 4 Answer Key": "",
                 }
-            }
+            },
          }
 },
     "h1-gp": { name: "H1 General Paper", years: {} }
   };
 
-const YEARS = [2020, 2021, 2022, 2023, 2024, 2025, 2026];
+const YEARS = [2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027];
