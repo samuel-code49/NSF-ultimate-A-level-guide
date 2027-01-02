@@ -1769,26 +1769,118 @@ const subjects = {
                     "Paper 4 Answer Key": "https://document.grail.moe/f09c586b0926474a838f307f6e116972.pdf?download=RI%202024%20J2%20H2%20Physics%20Prelim%20P4%20Answers.pdf"
                 },
                 "Dunman High School": {
-                    "Paper 1": "",
-                    "Paper 2": "",
-                    "Paper 3": "",                  
-                    "Paper 4": "",
-                    "Paper 1 Answer Key": "",
-                    "Paper 2 Answer Key": "",
-                    "Paper 3 Answer Key": "",
-                    "Paper 4 Answer Key": "",
+                    "Paper 1": "https://document.grail.moe/2367cefdc05a410a8f0a0302dcf1d818.pdf",
+                    "Paper 2": "https://document.grail.moe/7219ac00eab347aab0b616836b7554cc.pdf",
+                    "Paper 3": "https://document.grail.moe/06f57af2b2c140038e6f8a2cbfedcbfa.pdf",                  
+                    "Paper 4": "https://document.grail.moe/88c8b02491ba4dddb2071aa5528aa9c3.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/9e61861e940c458bb74ae5906e8e5f50.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/6190fcad8c97400997828713957939f6.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/3a04010f803d4d0cbe3b9e1ec2e251ad.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/1bb927ed0dc3443faa2179f113c39009.pdf"
                 },
                 "Victoria Junior College": {
-                    "Paper 1": "",
-                    "Paper 2": "",
-                    "Paper 3": "",
-                    "Paper 4":"",
-                    "Paper 1 Answer Key": "",
-                    "Paper 2 Answer Key": "",
-                    "Paper 3 Answer Key": "",
-                    "Paper 4 Answer Key": "",
+                    "Paper 1": "https://document.grail.moe/0e923c52385b4d8684c85cd9fe853d8c.pdf",
+                    "Paper 2": "https://document.grail.moe/5695a3ff49ae4750a37b4436fc9d3453.pdf",
+                    "Paper 3": "https://document.grail.moe/a18c1ecf9c4c4855bdb54541be768bed.pdf",
+                    "Paper 4": "https://document.grail.moe/0ccba0d121284ec1825446d3bd7f64eb.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/cd6f2b38b1504cdab57b9722b7595278.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/4e349b522ab14c9db56d093641a9c1fc.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/2cd439cc98ad4976ae42ceae9a686f30.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/c1af817486c048d6a3b815e18d45a568.pdf",
                 },
                 "Anglo-Chinese Junior College": {
+                    "Paper 1": "https://document.grail.moe/c256a1fd3cc0477a92e68e17f849c6ef.pdf",
+                    "Paper 2": "https://document.grail.moe/e9aefd3dfd6c4a7eba636448190eeee8.pdf",
+                    "Paper 3": "https://document.grail.moe/e902d044745944e39d61d40c26a03cb0.pdf",
+                    "Paper 4": "https://document.grail.moe/2a9dc51bae2040b886bf381bbfa5f269.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/c6435d5180b848ef8127694718705b73.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/ee3dad26d1174d81ac0b5b523a7a83e5.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/961a4ccd31a94e128e0879537061e6b7.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/8c4809d2cead4992a8116f7cd340ff81.pdf",
+                },
+                "Temasek Junior College": {
+                    "Paper 1": "https://document.grail.moe/569ddaf288ca4647b48b85085e1e1c68.pdf",
+                    "Paper 2": "https://document.grail.moe/a1afc59e2fec44ecaecba63e28109cad.pdf", 
+                    "Paper 3": "https://document.grail.moe/f4227c7dc5db404abb0f2f9131f8727e.pdf",
+                    "Paper 4": "", 
+                    "Paper 1 Answer Key": "https://document.grail.moe/be2197050b3d48d490d9a509cff75f00.pdf", 
+                    "Paper 2 Answer Key": "https://document.grail.moe/a1afc59e2fec44ecaecba63e28109cad.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/f4227c7dc5db404abb0f2f9131f8727e.pdf",
+                    "Paper 4 Answer Key": "",
+                },
+                "National Junior College": {
+                    "Paper 1": "https://document.grail.moe/2f19deffb7a043c9ae88df9dc48593d2.pdf",
+                    "Paper 2": "https://document.grail.moe/d75c54482a55471f8f84da6533fe7ff0.pdf",
+                    "Paper 3": "https://document.grail.moe/ce2d237e9afd43419f4baad26ec04b0c.pdf",
+                    "Paper 4": "https://document.grail.moe/7808545179884ead872fdba8a62c0f51.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/3e8ce977d752407fa0cc957777389dbc.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/8955ed1f3aab4e7890c3a8341fa51455.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/9d52811bafef4d0f9a05a4f7bc38ac22.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/98291b2dffc24fe583cb2084bd14e78e.pdf",
+                },
+                "River Valley High School": {
+                    "Paper 1": "https://document.grail.moe/65b683d9e3e144459280f4b3af15f1cf.pdf",
+                    "Paper 2": "https://document.grail.moe/10a6874928a749dca8bc0bc14e4686ff.pdf",
+                    "Paper 3": "https://document.grail.moe/67ecc6b14eec4f489a74515816b083ab.pdf",
+                    "Paper 4": "https://document.grail.moe/04ce22b65c364a0ab9caeec6e254c4ca.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/f13116a66784431992669f8d2d5f7db3.pdf?download=RVHS_H2_Physics_P1_Soln.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/c9fd691d89034b959b936c208447728d.pdf?download=RVHS_H2_Physics_P2_Soln.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/c02a1df98f44408bb045c5bc2a556f18.pdf?download=RVHS_H2_Physics_P3_Soln.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/3b0ea1bd809e4d77bca25443aa99fe4d.pdf",
+                },
+                "St. Andrew's Junior College": {
+                    "Paper 1": "https://document.grail.moe/d82d97ba78874ec4bb976eb48b819320.pdf",
+                    "Paper 2": "https://document.grail.moe/64ff61347add4516942100880ac16e31.pdf",
+                    "Paper 3": "https://document.grail.moe/144d05f8692d4a77b341df6b1999353e.pdf",
+                    "Paper 4": "https://document.grail.moe/170d6f470a7e41eba0342a595c45fcc0.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/d82d97ba78874ec4bb976eb48b819320.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/7184324be2ec4d32ac509a0fdbb22dd0.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/365fbb58ab754f3caa572cebeb3e9439.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/ddd5dce16c9b42fea656877fd33a910f.pdf",
+                },
+                "Eunoia Junior College": {
+                    "Paper 1": "https://document.grail.moe/b792a668d5d947a0b8dbc0e6d82c0e9e.pdf",
+                    "Paper 2": "https://document.grail.moe/027c8fbbaf454072944e35f2fff25f72.pdf",
+                    "Paper 3": "https://document.grail.moe/7f36a28778154aaa8f9018f2d08cb9ff.pdf",
+                    "Paper 4": "https://document.grail.moe/4a487427c689496c9a2342d9a4ca71b6.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/dc5dcb0222e348d29465410d2fbb2b21.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/dc5dcb0222e348d29465410d2fbb2b21.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/dc5dcb0222e348d29465410d2fbb2b21.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/3d7f0cd8711441d199c92a76839c6c38.pdf",
+                },
+                "Nanyang Junior College": {
+                    "Paper 1": "https://document.grail.moe/6a6ed7773fe74c379f429561f635b11a.pdf",
+                    "Paper 2": "https://document.grail.moe/332f3a75093a4e5e9a132b45d09fb5f2.pdf",
+                    "Paper 3": "https://document.grail.moe/6092669283ec419b97cae0443c6322db.pdf",
+                    "Paper 4": "https://document.grail.moe/9766b5a83c1644548004a0124993bae7.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/7c0a0537a0614024a25e16ee2d2fdf47.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/d606633b64094f40ab7f9eac96af3401.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/1c0fa59a20be4711b02788a5684f14d4.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/a900243a369f4975b209a60795525f6f.pdf",
+                },
+                "Anderson-Serangoon Junior College": {
+                    "Paper 1": "https://document.grail.moe/f326a7c57e734872882f5f0b0b548372.pdf",
+                    "Paper 2": "https://document.grail.moe/ab7436b429894d56ba4b8bb27270be57.pdf",
+                    "Paper 3": "https://document.grail.moe/bb4f3eaa2c1642ee95b5b892aedcbbe9.pdf",
+                    "Paper 4": "https://document.grail.moe/343ff33c991c4a99a35c9f1d7d3f52f7.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/e8e05aa1de89456b987e8f446106a67a.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/b02cf64108d1417db95057ce96f70d7d.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/3f7ec6b6d0c045fcbe7ae2c686bb07db.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/1e2a8bf818d24c0496b0f6ba49570a66.pdf",
+                }
+            },
+            2023: {
+                "Raffles Institute": {
+                    "Paper 1": "https://document.grail.moe/0c978adad7d4459285e4fea0468b4d9b.pdf",
+                    "Paper 2": "https://document.grail.moe/3273a667f1c243f0a8bf62a167a395c7.pdf",
+                    "Paper 3": "",
+                    "Paper 4": "https://document.grail.moe/d0ea0b64b1bd45c79b68d521b9ed6b20.pdf?download=2023%20RI%20H2%20Physics%20Prelims%20P4%20Questions.pdf",
+                    "Paper 1 Answer Key": "https://document.grail.moe/7a09caafe3424494af84404364202ce6.pdf",
+                    "Paper 2 Answer Key": "https://document.grail.moe/c899dbe3a4214f12958fa513b43d414c.pdf",
+                    "Paper 3 Answer Key": "https://document.grail.moe/bbdb183b0370496aabecf078a432f72b.pdf",
+                    "Paper 4 Answer Key": "https://document.grail.moe/979fa98cc1cd4b4988ef82f26c1f7102.pdf"
+                },
+                "Hwa Chong Institute": {
                     "Paper 1": "",
                     "Paper 2": "",
                     "Paper 3": "",
@@ -1796,27 +1888,169 @@ const subjects = {
                     "Paper 1 Answer Key": "",
                     "Paper 2 Answer Key": "",
                     "Paper 3 Answer Key": "",
-                    "Paper 4 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+                "Nanyang Junior College": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+                "Eunoia Junior College": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+                "Dunman High School": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
                 },
                 "Temasek Junior College": {
                     "Paper 1": "",
-                    "Paper 2": "", 
+                    "Paper 2": "",
                     "Paper 3": "",
-                    "Paper 4": "", 
-                    "Paper 1 Answer Key": "", 
+                    "Paper 4": "",
+                    "Paper 1 Answer Key": "",
                     "Paper 2 Answer Key": "",
                     "Paper 3 Answer Key": "",
-                    "Paper 4 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+                "Anderson-Serangoon Junior College": {
+                    "Paper 1": "", 
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
                 },
                 "National Junior College": {
                     "Paper 1": "",
                     "Paper 2": "",
                     "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+                "Anglo-Chinese Junior College": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4": "", 
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+                "Catholic Junior College": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+                "Jurong Pioneer Junior College": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                }
+            },
+            2022: {
+                "Raffles Junior College": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+                "Eunoia Junior College": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+                "Dunman High School": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+                "National Junior College": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+                "St Andrew's Junior College": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+                "Victoria Junior College": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
                     "Paper 4": "",
                     "Paper 1 Answer Key": "",
                     "Paper 2 Answer Key": "",
                     "Paper 3 Answer Key": "",
-                    "Paper 4 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+                "Temasek Junior College": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4": "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
                 },
                 "River Valley High School": {
                     "Paper 1": "",
@@ -1826,27 +2060,59 @@ const subjects = {
                     "Paper 1 Answer Key": "",
                     "Paper 2 Answer Key": "",
                     "Paper 3 Answer Key": "",
-                    "Paper 4 Answer Key": "",
+                    "Paper 4 Answer Key": ""
                 },
-                "St. Andrew's Junior College": {
+                "Anglo-Chinese Junior College": {
                     "Paper 1": "",
                     "Paper 2": "",
                     "Paper 3": "",
-                    "Paper 4": "",
+                    "Paper 4":  "",
                     "Paper 1 Answer Key": "",
                     "Paper 2 Answer Key": "",
                     "Paper 3 Answer Key": "",
-                    "Paper 4 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+            },
+            2021: {
+                "Raffles Institute": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
                 },
                 "Eunoia Junior College": {
                     "Paper 1": "",
                     "Paper 2": "",
                     "Paper 3": "",
-                    "Paper 4": "",
+                    "Paper 4":  "",
                     "Paper 1 Answer Key": "",
                     "Paper 2 Answer Key": "",
                     "Paper 3 Answer Key": "",
-                    "Paper 4 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+                "Dunman High School": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                },
+                "Jurong Pioneer Junior College": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
                 },
                 "Nanyang Junior College": {
                     "Paper 1": "",
@@ -1856,17 +2122,29 @@ const subjects = {
                     "Paper 1 Answer Key": "",
                     "Paper 2 Answer Key": "",
                     "Paper 3 Answer Key": "",
-                    "Paper 4 Answer Key": "",
+                    "Paper 4 Answer Key": ""
                 },
-                "Anderson-Serangoon Junior College": {
+                "St Andrew's Junior College": {
                     "Paper 1": "",
                     "Paper 2": "",
                     "Paper 3": "",
-                    "Paper 4": "",
+                    "Paper 4":  "",
                     "Paper 1 Answer Key": "",
                     "Paper 2 Answer Key": "",
                     "Paper 3 Answer Key": "",
-                    "Paper 4 Answer Key": "",
+                    "Paper 4 Answer Key": ""
+                }
+            },
+            2020: {
+                "Raffles Institute": {
+                    "Paper 1": "",
+                    "Paper 2": "",
+                    "Paper 3": "",
+                    "Paper 4":  "",
+                    "Paper 1 Answer Key": "",
+                    "Paper 2 Answer Key": "",
+                    "Paper 3 Answer Key": "",
+                    "Paper 4 Answer Key": ""
                 }
             }
          }
